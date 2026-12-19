@@ -1,0 +1,3866 @@
+{
+ "comodos": {
+  "Sala": {
+   "circuitos": [
+    "geral",
+    "circulacao",
+    "parede",
+    "quadro",
+    "tv",
+    "abajur",
+    "leitura"
+   ],
+   "padrao": "Visita: chegada",
+   "cenarios": {
+    "Apagada": {
+     "niveis": {
+      "geral": 0,
+      "circulacao": 0,
+      "parede": 0,
+      "quadro": 0,
+      "tv": 0,
+      "abajur": 0,
+      "leitura": 0
+     },
+     "kelvin": {
+      "geral": 2700,
+      "circulacao": 2700,
+      "parede": 2700,
+      "quadro": 2700,
+      "tv": 2700,
+      "abajur": 2700,
+      "leitura": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "circulacao": [
+       1,
+       0.74,
+       0.5
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "quadro": [
+       1,
+       0.74,
+       0.5
+      ],
+      "tv": [
+       1,
+       0.74,
+       0.5
+      ],
+      "abajur": [
+       1,
+       0.74,
+       0.5
+      ],
+      "leitura": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Dia": {
+     "niveis": {
+      "geral": 40,
+      "circulacao": 30,
+      "parede": 30,
+      "quadro": 30,
+      "tv": 0,
+      "abajur": 0,
+      "leitura": 0
+     },
+     "kelvin": {
+      "geral": 4000,
+      "circulacao": 4000,
+      "parede": 4000,
+      "quadro": 2700,
+      "tv": 4000,
+      "abajur": 4000,
+      "leitura": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "circulacao": [
+       1,
+       0.93,
+       0.85
+      ],
+      "parede": [
+       1,
+       0.93,
+       0.85
+      ],
+      "quadro": [
+       1,
+       0.74,
+       0.5
+      ],
+      "tv": [
+       1,
+       0.93,
+       0.85
+      ],
+      "abajur": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitura": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Visita: chegada": {
+     "niveis": {
+      "geral": 90,
+      "circulacao": 80,
+      "parede": 80,
+      "quadro": 100,
+      "tv": 30,
+      "abajur": 60,
+      "leitura": 30
+     },
+     "kelvin": {
+      "geral": 3000,
+      "circulacao": 3000,
+      "parede": 3000,
+      "quadro": 2700,
+      "tv": 3000,
+      "abajur": 3000,
+      "leitura": 3000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "circulacao": [
+       1,
+       0.8,
+       0.6
+      ],
+      "parede": [
+       1,
+       0.8,
+       0.6
+      ],
+      "quadro": [
+       1,
+       0.74,
+       0.5
+      ],
+      "tv": [
+       1,
+       0.8,
+       0.6
+      ],
+      "abajur": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitura": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Visita: mesa": {
+     "niveis": {
+      "geral": 10,
+      "circulacao": 15,
+      "parede": 35,
+      "quadro": 100,
+      "tv": 20,
+      "abajur": 50,
+      "leitura": 0
+     },
+     "kelvin": {
+      "geral": 2700,
+      "circulacao": 2700,
+      "parede": 2700,
+      "quadro": 2700,
+      "tv": 2700,
+      "abajur": 2700,
+      "leitura": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "circulacao": [
+       1,
+       0.74,
+       0.5
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "quadro": [
+       1,
+       0.74,
+       0.5
+      ],
+      "tv": [
+       1,
+       0.74,
+       0.5
+      ],
+      "abajur": [
+       1,
+       0.74,
+       0.5
+      ],
+      "leitura": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Visita: fim de noite": {
+     "niveis": {
+      "geral": 0,
+      "circulacao": 0,
+      "parede": 20,
+      "quadro": 20,
+      "tv": 20,
+      "abajur": 50,
+      "leitura": 0
+     },
+     "kelvin": {
+      "geral": 2400,
+      "circulacao": 2400,
+      "parede": 2400,
+      "quadro": 2400,
+      "tv": 2400,
+      "abajur": 2400,
+      "leitura": 2400
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.67,
+       0.41
+      ],
+      "circulacao": [
+       1,
+       0.67,
+       0.41
+      ],
+      "parede": [
+       1,
+       0.67,
+       0.41
+      ],
+      "quadro": [
+       1,
+       0.67,
+       0.41
+      ],
+      "tv": [
+       1,
+       0.67,
+       0.41
+      ],
+      "abajur": [
+       1,
+       0.67,
+       0.41
+      ],
+      "leitura": [
+       1,
+       0.67,
+       0.41
+      ]
+     }
+    },
+    "Filme": {
+     "niveis": {
+      "geral": 0,
+      "circulacao": 0,
+      "parede": 0,
+      "quadro": 0,
+      "tv": 8,
+      "abajur": 0,
+      "leitura": 0
+     },
+     "kelvin": {
+      "geral": 6500,
+      "circulacao": 6500,
+      "parede": 6500,
+      "quadro": 2700,
+      "tv": 6500,
+      "abajur": 6500,
+      "leitura": 6500
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.98,
+       0.98
+      ],
+      "circulacao": [
+       1,
+       0.98,
+       0.98
+      ],
+      "parede": [
+       1,
+       0.98,
+       0.98
+      ],
+      "quadro": [
+       1,
+       0.74,
+       0.5
+      ],
+      "tv": [
+       1,
+       0.98,
+       0.98
+      ],
+      "abajur": [
+       1,
+       0.98,
+       0.98
+      ],
+      "leitura": [
+       1,
+       0.98,
+       0.98
+      ]
+     }
+    },
+    "Leitura": {
+     "niveis": {
+      "geral": 0,
+      "circulacao": 0,
+      "parede": 15,
+      "quadro": 15,
+      "tv": 10,
+      "abajur": 30,
+      "leitura": 100
+     },
+     "kelvin": {
+      "geral": 3000,
+      "circulacao": 3000,
+      "parede": 3000,
+      "quadro": 2700,
+      "tv": 3000,
+      "abajur": 3000,
+      "leitura": 3000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "circulacao": [
+       1,
+       0.8,
+       0.6
+      ],
+      "parede": [
+       1,
+       0.8,
+       0.6
+      ],
+      "quadro": [
+       1,
+       0.74,
+       0.5
+      ],
+      "tv": [
+       1,
+       0.8,
+       0.6
+      ],
+      "abajur": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitura": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Relaxar": {
+     "niveis": {
+      "geral": 0,
+      "circulacao": 0,
+      "parede": 15,
+      "quadro": 20,
+      "tv": 15,
+      "abajur": 45,
+      "leitura": 0
+     },
+     "kelvin": {
+      "geral": 2400,
+      "circulacao": 2400,
+      "parede": 2400,
+      "quadro": 2400,
+      "tv": 2400,
+      "abajur": 2400,
+      "leitura": 2400
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.67,
+       0.41
+      ],
+      "circulacao": [
+       1,
+       0.67,
+       0.41
+      ],
+      "parede": [
+       1,
+       0.67,
+       0.41
+      ],
+      "quadro": [
+       1,
+       0.67,
+       0.41
+      ],
+      "tv": [
+       1,
+       0.67,
+       0.41
+      ],
+      "abajur": [
+       1,
+       0.67,
+       0.41
+      ],
+      "leitura": [
+       1,
+       0.67,
+       0.41
+      ]
+     }
+    },
+    "Limpeza": {
+     "niveis": {
+      "geral": 100,
+      "circulacao": 100,
+      "parede": 100,
+      "quadro": 100,
+      "tv": 100,
+      "abajur": 100,
+      "leitura": 100
+     },
+     "kelvin": {
+      "geral": 4000,
+      "circulacao": 4000,
+      "parede": 4000,
+      "quadro": 4000,
+      "tv": 4000,
+      "abajur": 4000,
+      "leitura": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "circulacao": [
+       1,
+       0.93,
+       0.85
+      ],
+      "parede": [
+       1,
+       0.93,
+       0.85
+      ],
+      "quadro": [
+       1,
+       0.93,
+       0.85
+      ],
+      "tv": [
+       1,
+       0.93,
+       0.85
+      ],
+      "abajur": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitura": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Madrugada": {
+     "niveis": {
+      "geral": 0,
+      "circulacao": 0,
+      "parede": 0,
+      "quadro": 0,
+      "tv": 0,
+      "abajur": 5,
+      "leitura": 0
+     },
+     "kelvin": {
+      "geral": 2000,
+      "circulacao": 2000,
+      "parede": 2000,
+      "quadro": 2000,
+      "tv": 2000,
+      "abajur": 2000,
+      "leitura": 2000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.56,
+       0.26
+      ],
+      "circulacao": [
+       1,
+       0.56,
+       0.26
+      ],
+      "parede": [
+       1,
+       0.56,
+       0.26
+      ],
+      "quadro": [
+       1,
+       0.56,
+       0.26
+      ],
+      "tv": [
+       1,
+       0.56,
+       0.26
+      ],
+      "abajur": [
+       1,
+       0.56,
+       0.26
+      ],
+      "leitura": [
+       1,
+       0.56,
+       0.26
+      ]
+     }
+    }
+   }
+  },
+  "Hall": {
+   "circuitos": [
+    "geral",
+    "balizador"
+   ],
+   "padrao": "Passagem",
+   "cenarios": {
+    "Apagada": {
+     "niveis": {
+      "geral": 0,
+      "balizador": 0
+     },
+     "kelvin": {
+      "geral": 2700,
+      "balizador": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "balizador": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Dia": {
+     "niveis": {
+      "geral": 50,
+      "balizador": 0
+     },
+     "kelvin": {
+      "geral": 4000,
+      "balizador": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "balizador": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Passagem": {
+     "niveis": {
+      "geral": 50,
+      "balizador": 0
+     },
+     "kelvin": {
+      "geral": 3000,
+      "balizador": 3000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "balizador": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Suave": {
+     "niveis": {
+      "geral": 20,
+      "balizador": 30
+     },
+     "kelvin": {
+      "geral": 2700,
+      "balizador": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "balizador": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Madrugada": {
+     "niveis": {
+      "geral": 0,
+      "balizador": 40
+     },
+     "kelvin": {
+      "geral": 2000,
+      "balizador": 2000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.56,
+       0.26
+      ],
+      "balizador": [
+       1,
+       0.56,
+       0.26
+      ]
+     }
+    },
+    "Limpeza": {
+     "niveis": {
+      "geral": 100,
+      "balizador": 100
+     },
+     "kelvin": {
+      "geral": 4000,
+      "balizador": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "balizador": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    }
+   }
+  },
+  "Cozinha": {
+   "circuitos": [
+    "geral",
+    "bancada",
+    "pendentes",
+    "tanque",
+    "sanca"
+   ],
+   "padrao": "Visita: chegada",
+   "cenarios": {
+    "Apagada": {
+     "niveis": {
+      "geral": 0,
+      "bancada": 0,
+      "pendentes": 0,
+      "tanque": 0,
+      "sanca": 0
+     },
+     "kelvin": {
+      "geral": 2700,
+      "bancada": 2700,
+      "pendentes": 2700,
+      "tanque": 2700,
+      "sanca": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "bancada": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "tanque": [
+       1,
+       0.74,
+       0.5
+      ],
+      "sanca": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Manha": {
+     "niveis": {
+      "geral": 80,
+      "bancada": 80,
+      "pendentes": 60,
+      "tanque": 0,
+      "sanca": 40
+     },
+     "kelvin": {
+      "geral": 4000,
+      "bancada": 4000,
+      "pendentes": 4000,
+      "tanque": 4000,
+      "sanca": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "bancada": [
+       1,
+       0.93,
+       0.85
+      ],
+      "pendentes": [
+       1,
+       0.93,
+       0.85
+      ],
+      "tanque": [
+       1,
+       0.93,
+       0.85
+      ],
+      "sanca": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Cozinhar de dia": {
+     "niveis": {
+      "geral": 90,
+      "bancada": 100,
+      "pendentes": 40,
+      "tanque": 40,
+      "sanca": 30
+     },
+     "kelvin": {
+      "geral": 4000,
+      "bancada": 4000,
+      "pendentes": 4000,
+      "tanque": 4000,
+      "sanca": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "bancada": [
+       1,
+       0.93,
+       0.85
+      ],
+      "pendentes": [
+       1,
+       0.93,
+       0.85
+      ],
+      "tanque": [
+       1,
+       0.93,
+       0.85
+      ],
+      "sanca": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Cozinhar a noite": {
+     "niveis": {
+      "geral": 90,
+      "bancada": 100,
+      "pendentes": 40,
+      "tanque": 40,
+      "sanca": 30
+     },
+     "kelvin": {
+      "geral": 3000,
+      "bancada": 3000,
+      "pendentes": 3000,
+      "tanque": 3000,
+      "sanca": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "bancada": [
+       1,
+       0.8,
+       0.6
+      ],
+      "pendentes": [
+       1,
+       0.8,
+       0.6
+      ],
+      "tanque": [
+       1,
+       0.8,
+       0.6
+      ],
+      "sanca": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Visita: chegada": {
+     "niveis": {
+      "geral": 50,
+      "bancada": 60,
+      "pendentes": 80,
+      "tanque": 0,
+      "sanca": 60
+     },
+     "kelvin": {
+      "geral": 3000,
+      "bancada": 3000,
+      "pendentes": 3000,
+      "tanque": 3000,
+      "sanca": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "bancada": [
+       1,
+       0.8,
+       0.6
+      ],
+      "pendentes": [
+       1,
+       0.8,
+       0.6
+      ],
+      "tanque": [
+       1,
+       0.8,
+       0.6
+      ],
+      "sanca": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Visita: mesa": {
+     "niveis": {
+      "geral": 0,
+      "bancada": 25,
+      "pendentes": 100,
+      "tanque": 0,
+      "sanca": 35
+     },
+     "kelvin": {
+      "geral": 2700,
+      "bancada": 2700,
+      "pendentes": 2700,
+      "tanque": 2700,
+      "sanca": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "bancada": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "tanque": [
+       1,
+       0.74,
+       0.5
+      ],
+      "sanca": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Fundo da sala": {
+     "niveis": {
+      "geral": 0,
+      "bancada": 15,
+      "pendentes": 30,
+      "tanque": 0,
+      "sanca": 35
+     },
+     "kelvin": {
+      "geral": 2400,
+      "bancada": 2400,
+      "pendentes": 2400,
+      "tanque": 2400,
+      "sanca": 2400
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.67,
+       0.41
+      ],
+      "bancada": [
+       1,
+       0.67,
+       0.41
+      ],
+      "pendentes": [
+       1,
+       0.67,
+       0.41
+      ],
+      "tanque": [
+       1,
+       0.67,
+       0.41
+      ],
+      "sanca": [
+       1,
+       0.67,
+       0.41
+      ]
+     }
+    },
+    "Lavanderia": {
+     "niveis": {
+      "geral": 20,
+      "bancada": 20,
+      "pendentes": 0,
+      "tanque": 100,
+      "sanca": 0
+     },
+     "kelvin": {
+      "geral": 4000,
+      "bancada": 4000,
+      "pendentes": 4000,
+      "tanque": 4000,
+      "sanca": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "bancada": [
+       1,
+       0.93,
+       0.85
+      ],
+      "pendentes": [
+       1,
+       0.93,
+       0.85
+      ],
+      "tanque": [
+       1,
+       0.93,
+       0.85
+      ],
+      "sanca": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Limpeza": {
+     "niveis": {
+      "geral": 100,
+      "bancada": 100,
+      "pendentes": 100,
+      "tanque": 100,
+      "sanca": 100
+     },
+     "kelvin": {
+      "geral": 4000,
+      "bancada": 4000,
+      "pendentes": 4000,
+      "tanque": 4000,
+      "sanca": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "bancada": [
+       1,
+       0.93,
+       0.85
+      ],
+      "pendentes": [
+       1,
+       0.93,
+       0.85
+      ],
+      "tanque": [
+       1,
+       0.93,
+       0.85
+      ],
+      "sanca": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Madrugada": {
+     "niveis": {
+      "geral": 0,
+      "bancada": 8,
+      "pendentes": 0,
+      "tanque": 0,
+      "sanca": 0
+     },
+     "kelvin": {
+      "geral": 2000,
+      "bancada": 2000,
+      "pendentes": 2000,
+      "tanque": 2000,
+      "sanca": 2000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.56,
+       0.26
+      ],
+      "bancada": [
+       1,
+       0.56,
+       0.26
+      ],
+      "pendentes": [
+       1,
+       0.56,
+       0.26
+      ],
+      "tanque": [
+       1,
+       0.56,
+       0.26
+      ],
+      "sanca": [
+       1,
+       0.56,
+       0.26
+      ]
+     }
+    }
+   }
+  },
+  "Varanda": {
+   "circuitos": [
+    "geral",
+    "parede"
+   ],
+   "padrao": "Receber",
+   "cenarios": {
+    "Apagada": {
+     "niveis": {
+      "geral": 0,
+      "parede": 0
+     },
+     "kelvin": {
+      "geral": 2700,
+      "parede": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Uso": {
+     "niveis": {
+      "geral": 80,
+      "parede": 40
+     },
+     "kelvin": {
+      "geral": 3000,
+      "parede": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Receber": {
+     "niveis": {
+      "geral": 20,
+      "parede": 70
+     },
+     "kelvin": {
+      "geral": 2700,
+      "parede": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Relaxar": {
+     "niveis": {
+      "geral": 0,
+      "parede": 25
+     },
+     "kelvin": {
+      "geral": 2400,
+      "parede": 2400
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.67,
+       0.41
+      ],
+      "parede": [
+       1,
+       0.67,
+       0.41
+      ]
+     }
+    },
+    "Limpeza": {
+     "niveis": {
+      "geral": 100,
+      "parede": 100
+     },
+     "kelvin": {
+      "geral": 4000,
+      "parede": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "parede": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    }
+   }
+  },
+  "Quarto": {
+   "circuitos": [
+    "central",
+    "estante",
+    "quadros",
+    "monitor",
+    "prateleiras",
+    "cortina",
+    "mesa",
+    "balizador",
+    "linha",
+    "braco"
+   ],
+   "padrao": "Visita no sofa",
+   "cenarios": {
+    "Apagada": {
+     "niveis": {
+      "central": 0,
+      "estante": 0,
+      "quadros": 0,
+      "monitor": 0,
+      "prateleiras": 0,
+      "cortina": 0,
+      "mesa": 0,
+      "balizador": 0,
+      "linha": 0,
+      "braco": 0
+     },
+     "kelvin": {
+      "central": 2700,
+      "estante": 2700,
+      "quadros": 2700,
+      "monitor": 2700,
+      "prateleiras": 2700,
+      "cortina": 2700,
+      "mesa": 2700,
+      "balizador": 2700,
+      "linha": 2700,
+      "braco": 2700
+     },
+     "cor": {
+      "central": [
+       1,
+       0.74,
+       0.5
+      ],
+      "estante": [
+       1,
+       0.74,
+       0.5
+      ],
+      "quadros": [
+       1,
+       0.74,
+       0.5
+      ],
+      "monitor": [
+       1,
+       0.74,
+       0.5
+      ],
+      "prateleiras": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.74,
+       0.5
+      ],
+      "mesa": [
+       1,
+       0.74,
+       0.5
+      ],
+      "balizador": [
+       1,
+       0.74,
+       0.5
+      ],
+      "linha": [
+       1,
+       0.74,
+       0.5
+      ],
+      "braco": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Trabalho de dia": {
+     "niveis": {
+      "central": 60,
+      "estante": 20,
+      "quadros": 30,
+      "monitor": 60,
+      "prateleiras": 0,
+      "cortina": 0,
+      "mesa": 50,
+      "balizador": 0,
+      "linha": 100,
+      "braco": 60
+     },
+     "kelvin": {
+      "central": 4000,
+      "estante": 4000,
+      "quadros": 2700,
+      "monitor": 4000,
+      "prateleiras": 2700,
+      "cortina": 4000,
+      "mesa": 4000,
+      "balizador": 4000,
+      "linha": 4000,
+      "braco": 4000
+     },
+     "cor": {
+      "central": [
+       1,
+       0.93,
+       0.85
+      ],
+      "estante": [
+       1,
+       0.93,
+       0.85
+      ],
+      "quadros": [
+       1,
+       0.74,
+       0.5
+      ],
+      "monitor": [
+       1,
+       0.93,
+       0.85
+      ],
+      "prateleiras": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.93,
+       0.85
+      ],
+      "mesa": [
+       1,
+       0.93,
+       0.85
+      ],
+      "balizador": [
+       1,
+       0.93,
+       0.85
+      ],
+      "linha": [
+       1,
+       0.93,
+       0.85
+      ],
+      "braco": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Trabalho a noite": {
+     "niveis": {
+      "central": 60,
+      "estante": 30,
+      "quadros": 40,
+      "monitor": 100,
+      "prateleiras": 40,
+      "cortina": 0,
+      "mesa": 70,
+      "balizador": 0,
+      "linha": 80,
+      "braco": 80
+     },
+     "kelvin": {
+      "central": 3000,
+      "estante": 3000,
+      "quadros": 2700,
+      "monitor": 3000,
+      "prateleiras": 2700,
+      "cortina": 3000,
+      "mesa": 3000,
+      "balizador": 3000,
+      "linha": 3000,
+      "braco": 3000
+     },
+     "cor": {
+      "central": [
+       1,
+       0.8,
+       0.6
+      ],
+      "estante": [
+       1,
+       0.8,
+       0.6
+      ],
+      "quadros": [
+       1,
+       0.74,
+       0.5
+      ],
+      "monitor": [
+       1,
+       0.8,
+       0.6
+      ],
+      "prateleiras": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.8,
+       0.6
+      ],
+      "mesa": [
+       1,
+       0.8,
+       0.6
+      ],
+      "balizador": [
+       1,
+       0.8,
+       0.6
+      ],
+      "linha": [
+       1,
+       0.8,
+       0.6
+      ],
+      "braco": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Relaxar": {
+     "niveis": {
+      "central": 0,
+      "estante": 0,
+      "quadros": 35,
+      "monitor": 0,
+      "prateleiras": 50,
+      "cortina": 30,
+      "mesa": 0,
+      "balizador": 0,
+      "linha": 0,
+      "braco": 0
+     },
+     "kelvin": {
+      "central": 2400,
+      "estante": 2400,
+      "quadros": 2400,
+      "monitor": 2400,
+      "prateleiras": 2400,
+      "cortina": 2400,
+      "mesa": 2400,
+      "balizador": 2400,
+      "linha": 2400,
+      "braco": 2400
+     },
+     "cor": {
+      "central": [
+       1,
+       0.67,
+       0.41
+      ],
+      "estante": [
+       1,
+       0.67,
+       0.41
+      ],
+      "quadros": [
+       1,
+       0.67,
+       0.41
+      ],
+      "monitor": [
+       1,
+       0.67,
+       0.41
+      ],
+      "prateleiras": [
+       1,
+       0.67,
+       0.41
+      ],
+      "cortina": [
+       1,
+       0.67,
+       0.41
+      ],
+      "mesa": [
+       1,
+       0.67,
+       0.41
+      ],
+      "balizador": [
+       1,
+       0.67,
+       0.41
+      ],
+      "linha": [
+       1,
+       0.67,
+       0.41
+      ],
+      "braco": [
+       1,
+       0.67,
+       0.41
+      ]
+     }
+    },
+    "Jogo": {
+     "niveis": {
+      "central": 0,
+      "estante": 0,
+      "quadros": 15,
+      "monitor": 10,
+      "prateleiras": 40,
+      "cortina": 0,
+      "mesa": 30,
+      "balizador": 0,
+      "linha": 0,
+      "braco": 0
+     },
+     "kelvin": {
+      "central": 2200,
+      "estante": 2200,
+      "quadros": 2200,
+      "monitor": 2200,
+      "prateleiras": 2200,
+      "cortina": 2200,
+      "mesa": 2200,
+      "balizador": 2200,
+      "linha": 2200,
+      "braco": 2200
+     },
+     "cor": {
+      "central": [
+       1,
+       0.62,
+       0.34
+      ],
+      "estante": [
+       1,
+       0.62,
+       0.34
+      ],
+      "quadros": [
+       1,
+       0.62,
+       0.34
+      ],
+      "monitor": [
+       1,
+       0.62,
+       0.34
+      ],
+      "prateleiras": [
+       1,
+       0.62,
+       0.34
+      ],
+      "cortina": [
+       1,
+       0.62,
+       0.34
+      ],
+      "mesa": [
+       1,
+       0.62,
+       0.34
+      ],
+      "balizador": [
+       1,
+       0.62,
+       0.34
+      ],
+      "linha": [
+       1,
+       0.62,
+       0.34
+      ],
+      "braco": [
+       1,
+       0.62,
+       0.34
+      ]
+     }
+    },
+    "Visita no sofa": {
+     "niveis": {
+      "central": 15,
+      "estante": 20,
+      "quadros": 90,
+      "monitor": 0,
+      "prateleiras": 60,
+      "cortina": 50,
+      "mesa": 0,
+      "balizador": 0,
+      "linha": 10,
+      "braco": 0
+     },
+     "kelvin": {
+      "central": 2700,
+      "estante": 2700,
+      "quadros": 2700,
+      "monitor": 2700,
+      "prateleiras": 2700,
+      "cortina": 2700,
+      "mesa": 2700,
+      "balizador": 2700,
+      "linha": 2700,
+      "braco": 2700
+     },
+     "cor": {
+      "central": [
+       1,
+       0.74,
+       0.5
+      ],
+      "estante": [
+       1,
+       0.74,
+       0.5
+      ],
+      "quadros": [
+       1,
+       0.74,
+       0.5
+      ],
+      "monitor": [
+       1,
+       0.74,
+       0.5
+      ],
+      "prateleiras": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.74,
+       0.5
+      ],
+      "mesa": [
+       1,
+       0.74,
+       0.5
+      ],
+      "balizador": [
+       1,
+       0.74,
+       0.5
+      ],
+      "linha": [
+       1,
+       0.74,
+       0.5
+      ],
+      "braco": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Limpeza": {
+     "niveis": {
+      "central": 100,
+      "estante": 100,
+      "quadros": 100,
+      "monitor": 100,
+      "prateleiras": 100,
+      "cortina": 100,
+      "mesa": 100,
+      "balizador": 100,
+      "linha": 100,
+      "braco": 100
+     },
+     "kelvin": {
+      "central": 4000,
+      "estante": 4000,
+      "quadros": 4000,
+      "monitor": 4000,
+      "prateleiras": 4000,
+      "cortina": 4000,
+      "mesa": 4000,
+      "balizador": 4000,
+      "linha": 4000,
+      "braco": 4000
+     },
+     "cor": {
+      "central": [
+       1,
+       0.93,
+       0.85
+      ],
+      "estante": [
+       1,
+       0.93,
+       0.85
+      ],
+      "quadros": [
+       1,
+       0.93,
+       0.85
+      ],
+      "monitor": [
+       1,
+       0.93,
+       0.85
+      ],
+      "prateleiras": [
+       1,
+       0.93,
+       0.85
+      ],
+      "cortina": [
+       1,
+       0.93,
+       0.85
+      ],
+      "mesa": [
+       1,
+       0.93,
+       0.85
+      ],
+      "balizador": [
+       1,
+       0.93,
+       0.85
+      ],
+      "linha": [
+       1,
+       0.93,
+       0.85
+      ],
+      "braco": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Madrugada": {
+     "niveis": {
+      "central": 0,
+      "estante": 0,
+      "quadros": 0,
+      "monitor": 0,
+      "prateleiras": 0,
+      "cortina": 0,
+      "mesa": 0,
+      "balizador": 40,
+      "linha": 0,
+      "braco": 0
+     },
+     "kelvin": {
+      "central": 2000,
+      "estante": 2000,
+      "quadros": 2000,
+      "monitor": 2000,
+      "prateleiras": 2000,
+      "cortina": 2000,
+      "mesa": 2000,
+      "balizador": 2000,
+      "linha": 2000,
+      "braco": 2000
+     },
+     "cor": {
+      "central": [
+       1,
+       0.56,
+       0.26
+      ],
+      "estante": [
+       1,
+       0.56,
+       0.26
+      ],
+      "quadros": [
+       1,
+       0.56,
+       0.26
+      ],
+      "monitor": [
+       1,
+       0.56,
+       0.26
+      ],
+      "prateleiras": [
+       1,
+       0.56,
+       0.26
+      ],
+      "cortina": [
+       1,
+       0.56,
+       0.26
+      ],
+      "mesa": [
+       1,
+       0.56,
+       0.26
+      ],
+      "balizador": [
+       1,
+       0.56,
+       0.26
+      ],
+      "linha": [
+       1,
+       0.56,
+       0.26
+      ],
+      "braco": [
+       1,
+       0.56,
+       0.26
+      ]
+     }
+    }
+   }
+  },
+  "Suite": {
+   "circuitos": [
+    "geral",
+    "armario",
+    "cabeceira",
+    "pendentes",
+    "cortina",
+    "vitrine",
+    "penteadeira",
+    "espelho",
+    "balizador",
+    "leitor janela",
+    "leitor porta"
+   ],
+   "padrao": "Relaxar",
+   "cenarios": {
+    "Apagada": {
+     "niveis": {
+      "geral": 0,
+      "armario": 0,
+      "cabeceira": 0,
+      "pendentes": 0,
+      "cortina": 0,
+      "vitrine": 0,
+      "penteadeira": 0,
+      "espelho": 0,
+      "balizador": 0,
+      "leitor janela": 0,
+      "leitor porta": 0
+     },
+     "kelvin": {
+      "geral": 2700,
+      "armario": 2700,
+      "cabeceira": 2700,
+      "pendentes": 2700,
+      "cortina": 2700,
+      "vitrine": 2700,
+      "penteadeira": 2700,
+      "espelho": 2700,
+      "balizador": 2700,
+      "leitor janela": 2700,
+      "leitor porta": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "armario": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cabeceira": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.74,
+       0.5
+      ],
+      "vitrine": [
+       1,
+       0.74,
+       0.5
+      ],
+      "penteadeira": [
+       1,
+       0.74,
+       0.5
+      ],
+      "espelho": [
+       1,
+       0.74,
+       0.5
+      ],
+      "balizador": [
+       1,
+       0.74,
+       0.5
+      ],
+      "leitor janela": [
+       1,
+       0.74,
+       0.5
+      ],
+      "leitor porta": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Dia": {
+     "niveis": {
+      "geral": 50,
+      "armario": 30,
+      "cabeceira": 0,
+      "pendentes": 0,
+      "cortina": 0,
+      "vitrine": 40,
+      "penteadeira": 0,
+      "espelho": 0,
+      "balizador": 0,
+      "leitor janela": 0,
+      "leitor porta": 0
+     },
+     "kelvin": {
+      "geral": 4000,
+      "armario": 4000,
+      "cabeceira": 2700,
+      "pendentes": 2700,
+      "cortina": 4000,
+      "vitrine": 4000,
+      "penteadeira": 4000,
+      "espelho": 4000,
+      "balizador": 4000,
+      "leitor janela": 4000,
+      "leitor porta": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "armario": [
+       1,
+       0.93,
+       0.85
+      ],
+      "cabeceira": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.93,
+       0.85
+      ],
+      "vitrine": [
+       1,
+       0.93,
+       0.85
+      ],
+      "penteadeira": [
+       1,
+       0.93,
+       0.85
+      ],
+      "espelho": [
+       1,
+       0.93,
+       0.85
+      ],
+      "balizador": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitor janela": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitor porta": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Noite": {
+     "niveis": {
+      "geral": 85,
+      "armario": 60,
+      "cabeceira": 50,
+      "pendentes": 30,
+      "cortina": 30,
+      "vitrine": 60,
+      "penteadeira": 50,
+      "espelho": 40,
+      "balizador": 0,
+      "leitor janela": 0,
+      "leitor porta": 0
+     },
+     "kelvin": {
+      "geral": 3000,
+      "armario": 3000,
+      "cabeceira": 2700,
+      "pendentes": 2700,
+      "cortina": 3000,
+      "vitrine": 3000,
+      "penteadeira": 3000,
+      "espelho": 3000,
+      "balizador": 3000,
+      "leitor janela": 3000,
+      "leitor porta": 3000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "armario": [
+       1,
+       0.8,
+       0.6
+      ],
+      "cabeceira": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.8,
+       0.6
+      ],
+      "vitrine": [
+       1,
+       0.8,
+       0.6
+      ],
+      "penteadeira": [
+       1,
+       0.8,
+       0.6
+      ],
+      "espelho": [
+       1,
+       0.8,
+       0.6
+      ],
+      "balizador": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitor janela": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitor porta": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Vestir de dia": {
+     "niveis": {
+      "geral": 50,
+      "armario": 100,
+      "cabeceira": 0,
+      "pendentes": 0,
+      "cortina": 0,
+      "vitrine": 100,
+      "penteadeira": 100,
+      "espelho": 100,
+      "balizador": 0,
+      "leitor janela": 0,
+      "leitor porta": 0
+     },
+     "kelvin": {
+      "geral": 4000,
+      "armario": 4000,
+      "cabeceira": 2700,
+      "pendentes": 2700,
+      "cortina": 4000,
+      "vitrine": 4000,
+      "penteadeira": 4000,
+      "espelho": 4000,
+      "balizador": 4000,
+      "leitor janela": 4000,
+      "leitor porta": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "armario": [
+       1,
+       0.93,
+       0.85
+      ],
+      "cabeceira": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.93,
+       0.85
+      ],
+      "vitrine": [
+       1,
+       0.93,
+       0.85
+      ],
+      "penteadeira": [
+       1,
+       0.93,
+       0.85
+      ],
+      "espelho": [
+       1,
+       0.93,
+       0.85
+      ],
+      "balizador": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitor janela": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitor porta": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Vestir a noite": {
+     "niveis": {
+      "geral": 50,
+      "armario": 100,
+      "cabeceira": 30,
+      "pendentes": 0,
+      "cortina": 0,
+      "vitrine": 100,
+      "penteadeira": 100,
+      "espelho": 100,
+      "balizador": 0,
+      "leitor janela": 0,
+      "leitor porta": 0
+     },
+     "kelvin": {
+      "geral": 3000,
+      "armario": 3000,
+      "cabeceira": 2700,
+      "pendentes": 2700,
+      "cortina": 3000,
+      "vitrine": 3000,
+      "penteadeira": 3000,
+      "espelho": 3000,
+      "balizador": 3000,
+      "leitor janela": 3000,
+      "leitor porta": 3000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "armario": [
+       1,
+       0.8,
+       0.6
+      ],
+      "cabeceira": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.8,
+       0.6
+      ],
+      "vitrine": [
+       1,
+       0.8,
+       0.6
+      ],
+      "penteadeira": [
+       1,
+       0.8,
+       0.6
+      ],
+      "espelho": [
+       1,
+       0.8,
+       0.6
+      ],
+      "balizador": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitor janela": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitor porta": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Relaxar": {
+     "niveis": {
+      "geral": 0,
+      "armario": 0,
+      "cabeceira": 65,
+      "pendentes": 35,
+      "cortina": 55,
+      "vitrine": 50,
+      "penteadeira": 20,
+      "espelho": 0,
+      "balizador": 20,
+      "leitor janela": 0,
+      "leitor porta": 0
+     },
+     "kelvin": {
+      "geral": 2400,
+      "armario": 2400,
+      "cabeceira": 2400,
+      "pendentes": 2400,
+      "cortina": 2400,
+      "vitrine": 2400,
+      "penteadeira": 2400,
+      "espelho": 2400,
+      "balizador": 2400,
+      "leitor janela": 2400,
+      "leitor porta": 2400
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.67,
+       0.41
+      ],
+      "armario": [
+       1,
+       0.67,
+       0.41
+      ],
+      "cabeceira": [
+       1,
+       0.67,
+       0.41
+      ],
+      "pendentes": [
+       1,
+       0.67,
+       0.41
+      ],
+      "cortina": [
+       1,
+       0.67,
+       0.41
+      ],
+      "vitrine": [
+       1,
+       0.67,
+       0.41
+      ],
+      "penteadeira": [
+       1,
+       0.67,
+       0.41
+      ],
+      "espelho": [
+       1,
+       0.67,
+       0.41
+      ],
+      "balizador": [
+       1,
+       0.67,
+       0.41
+      ],
+      "leitor janela": [
+       1,
+       0.67,
+       0.41
+      ],
+      "leitor porta": [
+       1,
+       0.67,
+       0.41
+      ]
+     }
+    },
+    "Leitura": {
+     "niveis": {
+      "geral": 0,
+      "armario": 0,
+      "cabeceira": 70,
+      "pendentes": 40,
+      "cortina": 40,
+      "vitrine": 30,
+      "penteadeira": 0,
+      "espelho": 0,
+      "balizador": 0,
+      "leitor janela": 80,
+      "leitor porta": 80
+     },
+     "kelvin": {
+      "geral": 3000,
+      "armario": 3000,
+      "cabeceira": 2700,
+      "pendentes": 2700,
+      "cortina": 3000,
+      "vitrine": 3000,
+      "penteadeira": 3000,
+      "espelho": 3000,
+      "balizador": 3000,
+      "leitor janela": 3000,
+      "leitor porta": 3000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "armario": [
+       1,
+       0.8,
+       0.6
+      ],
+      "cabeceira": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.8,
+       0.6
+      ],
+      "vitrine": [
+       1,
+       0.8,
+       0.6
+      ],
+      "penteadeira": [
+       1,
+       0.8,
+       0.6
+      ],
+      "espelho": [
+       1,
+       0.8,
+       0.6
+      ],
+      "balizador": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitor janela": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitor porta": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Leitura de um lado": {
+     "niveis": {
+      "geral": 0,
+      "armario": 0,
+      "cabeceira": 15,
+      "pendentes": 10,
+      "cortina": 0,
+      "vitrine": 0,
+      "penteadeira": 0,
+      "espelho": 0,
+      "balizador": 20,
+      "leitor janela": 70,
+      "leitor porta": 0
+     },
+     "kelvin": {
+      "geral": 3000,
+      "armario": 3000,
+      "cabeceira": 2700,
+      "pendentes": 2700,
+      "cortina": 3000,
+      "vitrine": 3000,
+      "penteadeira": 3000,
+      "espelho": 3000,
+      "balizador": 3000,
+      "leitor janela": 3000,
+      "leitor porta": 3000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "armario": [
+       1,
+       0.8,
+       0.6
+      ],
+      "cabeceira": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.8,
+       0.6
+      ],
+      "vitrine": [
+       1,
+       0.8,
+       0.6
+      ],
+      "penteadeira": [
+       1,
+       0.8,
+       0.6
+      ],
+      "espelho": [
+       1,
+       0.8,
+       0.6
+      ],
+      "balizador": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitor janela": [
+       1,
+       0.8,
+       0.6
+      ],
+      "leitor porta": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Limpeza": {
+     "niveis": {
+      "geral": 100,
+      "armario": 100,
+      "cabeceira": 100,
+      "pendentes": 100,
+      "cortina": 100,
+      "vitrine": 100,
+      "penteadeira": 100,
+      "espelho": 100,
+      "balizador": 100,
+      "leitor janela": 100,
+      "leitor porta": 100
+     },
+     "kelvin": {
+      "geral": 4000,
+      "armario": 4000,
+      "cabeceira": 4000,
+      "pendentes": 4000,
+      "cortina": 4000,
+      "vitrine": 4000,
+      "penteadeira": 4000,
+      "espelho": 4000,
+      "balizador": 4000,
+      "leitor janela": 4000,
+      "leitor porta": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "armario": [
+       1,
+       0.93,
+       0.85
+      ],
+      "cabeceira": [
+       1,
+       0.93,
+       0.85
+      ],
+      "pendentes": [
+       1,
+       0.93,
+       0.85
+      ],
+      "cortina": [
+       1,
+       0.93,
+       0.85
+      ],
+      "vitrine": [
+       1,
+       0.93,
+       0.85
+      ],
+      "penteadeira": [
+       1,
+       0.93,
+       0.85
+      ],
+      "espelho": [
+       1,
+       0.93,
+       0.85
+      ],
+      "balizador": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitor janela": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitor porta": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Madrugada": {
+     "niveis": {
+      "geral": 0,
+      "armario": 0,
+      "cabeceira": 0,
+      "pendentes": 0,
+      "cortina": 0,
+      "vitrine": 0,
+      "penteadeira": 0,
+      "espelho": 0,
+      "balizador": 40,
+      "leitor janela": 0,
+      "leitor porta": 0
+     },
+     "kelvin": {
+      "geral": 2000,
+      "armario": 2000,
+      "cabeceira": 2000,
+      "pendentes": 2000,
+      "cortina": 2000,
+      "vitrine": 2000,
+      "penteadeira": 2000,
+      "espelho": 2000,
+      "balizador": 2000,
+      "leitor janela": 2000,
+      "leitor porta": 2000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.56,
+       0.26
+      ],
+      "armario": [
+       1,
+       0.56,
+       0.26
+      ],
+      "cabeceira": [
+       1,
+       0.56,
+       0.26
+      ],
+      "pendentes": [
+       1,
+       0.56,
+       0.26
+      ],
+      "cortina": [
+       1,
+       0.56,
+       0.26
+      ],
+      "vitrine": [
+       1,
+       0.56,
+       0.26
+      ],
+      "penteadeira": [
+       1,
+       0.56,
+       0.26
+      ],
+      "espelho": [
+       1,
+       0.56,
+       0.26
+      ],
+      "balizador": [
+       1,
+       0.56,
+       0.26
+      ],
+      "leitor janela": [
+       1,
+       0.56,
+       0.26
+      ],
+      "leitor porta": [
+       1,
+       0.56,
+       0.26
+      ]
+     }
+    },
+    "Acordar": {
+     "niveis": {
+      "geral": 30,
+      "armario": 0,
+      "cabeceira": 40,
+      "pendentes": 0,
+      "cortina": 60,
+      "vitrine": 0,
+      "penteadeira": 0,
+      "espelho": 0,
+      "balizador": 0,
+      "leitor janela": 0,
+      "leitor porta": 0
+     },
+     "kelvin": {
+      "geral": 4000,
+      "armario": 4000,
+      "cabeceira": 2700,
+      "pendentes": 2700,
+      "cortina": 4000,
+      "vitrine": 4000,
+      "penteadeira": 4000,
+      "espelho": 4000,
+      "balizador": 4000,
+      "leitor janela": 4000,
+      "leitor porta": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "armario": [
+       1,
+       0.93,
+       0.85
+      ],
+      "cabeceira": [
+       1,
+       0.74,
+       0.5
+      ],
+      "pendentes": [
+       1,
+       0.74,
+       0.5
+      ],
+      "cortina": [
+       1,
+       0.93,
+       0.85
+      ],
+      "vitrine": [
+       1,
+       0.93,
+       0.85
+      ],
+      "penteadeira": [
+       1,
+       0.93,
+       0.85
+      ],
+      "espelho": [
+       1,
+       0.93,
+       0.85
+      ],
+      "balizador": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitor janela": [
+       1,
+       0.93,
+       0.85
+      ],
+      "leitor porta": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    }
+   }
+  },
+  "Banho social": {
+   "circuitos": [
+    "geral",
+    "box",
+    "espelho",
+    "topo",
+    "parede",
+    "piso"
+   ],
+   "padrao": "Rotina a noite",
+   "cenarios": {
+    "Apagada": {
+     "niveis": {
+      "geral": 0,
+      "box": 0,
+      "espelho": 0,
+      "topo": 0,
+      "parede": 0,
+      "piso": 0
+     },
+     "kelvin": {
+      "geral": 2700,
+      "box": 2700,
+      "espelho": 2700,
+      "topo": 2700,
+      "parede": 2700,
+      "piso": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "box": [
+       1,
+       0.74,
+       0.5
+      ],
+      "espelho": [
+       1,
+       0.74,
+       0.5
+      ],
+      "topo": [
+       1,
+       0.74,
+       0.5
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "piso": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Manha": {
+     "niveis": {
+      "geral": 80,
+      "box": 0,
+      "espelho": 100,
+      "topo": 100,
+      "parede": 40,
+      "piso": 0
+     },
+     "kelvin": {
+      "geral": 4000,
+      "box": 4000,
+      "espelho": 4000,
+      "topo": 4000,
+      "parede": 2700,
+      "piso": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "box": [
+       1,
+       0.93,
+       0.85
+      ],
+      "espelho": [
+       1,
+       0.93,
+       0.85
+      ],
+      "topo": [
+       1,
+       0.93,
+       0.85
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "piso": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Rotina a noite": {
+     "niveis": {
+      "geral": 50,
+      "box": 0,
+      "espelho": 100,
+      "topo": 80,
+      "parede": 30,
+      "piso": 0
+     },
+     "kelvin": {
+      "geral": 3000,
+      "box": 3000,
+      "espelho": 3000,
+      "topo": 3000,
+      "parede": 2700,
+      "piso": 3000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "box": [
+       1,
+       0.8,
+       0.6
+      ],
+      "espelho": [
+       1,
+       0.8,
+       0.6
+      ],
+      "topo": [
+       1,
+       0.8,
+       0.6
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "piso": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Banho": {
+     "niveis": {
+      "geral": 30,
+      "box": 70,
+      "espelho": 40,
+      "topo": 0,
+      "parede": 60,
+      "piso": 30
+     },
+     "kelvin": {
+      "geral": 2700,
+      "box": 2700,
+      "espelho": 2700,
+      "topo": 2700,
+      "parede": 2700,
+      "piso": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "box": [
+       1,
+       0.74,
+       0.5
+      ],
+      "espelho": [
+       1,
+       0.74,
+       0.5
+      ],
+      "topo": [
+       1,
+       0.74,
+       0.5
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "piso": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Banho relaxante": {
+     "niveis": {
+      "geral": 0,
+      "box": 0,
+      "espelho": 10,
+      "topo": 0,
+      "parede": 50,
+      "piso": 60
+     },
+     "kelvin": {
+      "geral": 2200,
+      "box": 2200,
+      "espelho": 2200,
+      "topo": 2200,
+      "parede": 2200,
+      "piso": 2200
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.62,
+       0.34
+      ],
+      "box": [
+       1,
+       0.62,
+       0.34
+      ],
+      "espelho": [
+       1,
+       0.62,
+       0.34
+      ],
+      "topo": [
+       1,
+       0.62,
+       0.34
+      ],
+      "parede": [
+       1,
+       0.62,
+       0.34
+      ],
+      "piso": [
+       1,
+       0.62,
+       0.34
+      ]
+     }
+    },
+    "Limpeza": {
+     "niveis": {
+      "geral": 100,
+      "box": 100,
+      "espelho": 100,
+      "topo": 100,
+      "parede": 100,
+      "piso": 100
+     },
+     "kelvin": {
+      "geral": 4000,
+      "box": 4000,
+      "espelho": 4000,
+      "topo": 4000,
+      "parede": 4000,
+      "piso": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "box": [
+       1,
+       0.93,
+       0.85
+      ],
+      "espelho": [
+       1,
+       0.93,
+       0.85
+      ],
+      "topo": [
+       1,
+       0.93,
+       0.85
+      ],
+      "parede": [
+       1,
+       0.93,
+       0.85
+      ],
+      "piso": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Madrugada": {
+     "niveis": {
+      "geral": 0,
+      "box": 0,
+      "espelho": 0,
+      "topo": 0,
+      "parede": 0,
+      "piso": 70
+     },
+     "kelvin": {
+      "geral": 2000,
+      "box": 2000,
+      "espelho": 2000,
+      "topo": 2000,
+      "parede": 2000,
+      "piso": 2000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.56,
+       0.26
+      ],
+      "box": [
+       1,
+       0.56,
+       0.26
+      ],
+      "espelho": [
+       1,
+       0.56,
+       0.26
+      ],
+      "topo": [
+       1,
+       0.56,
+       0.26
+      ],
+      "parede": [
+       1,
+       0.56,
+       0.26
+      ],
+      "piso": [
+       1,
+       0.56,
+       0.26
+      ]
+     }
+    }
+   }
+  },
+  "Banho suite": {
+   "circuitos": [
+    "geral",
+    "box",
+    "espelho",
+    "topo",
+    "parede",
+    "piso"
+   ],
+   "padrao": "Apagada",
+   "cenarios": {
+    "Apagada": {
+     "niveis": {
+      "geral": 0,
+      "box": 0,
+      "espelho": 0,
+      "topo": 0,
+      "parede": 0,
+      "piso": 0
+     },
+     "kelvin": {
+      "geral": 2700,
+      "box": 2700,
+      "espelho": 2700,
+      "topo": 2700,
+      "parede": 2700,
+      "piso": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "box": [
+       1,
+       0.74,
+       0.5
+      ],
+      "espelho": [
+       1,
+       0.74,
+       0.5
+      ],
+      "topo": [
+       1,
+       0.74,
+       0.5
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "piso": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Manha": {
+     "niveis": {
+      "geral": 80,
+      "box": 0,
+      "espelho": 100,
+      "topo": 100,
+      "parede": 40,
+      "piso": 0
+     },
+     "kelvin": {
+      "geral": 4000,
+      "box": 4000,
+      "espelho": 4000,
+      "topo": 4000,
+      "parede": 2700,
+      "piso": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "box": [
+       1,
+       0.93,
+       0.85
+      ],
+      "espelho": [
+       1,
+       0.93,
+       0.85
+      ],
+      "topo": [
+       1,
+       0.93,
+       0.85
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "piso": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Rotina a noite": {
+     "niveis": {
+      "geral": 50,
+      "box": 0,
+      "espelho": 100,
+      "topo": 80,
+      "parede": 30,
+      "piso": 0
+     },
+     "kelvin": {
+      "geral": 3000,
+      "box": 3000,
+      "espelho": 3000,
+      "topo": 3000,
+      "parede": 2700,
+      "piso": 3000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.8,
+       0.6
+      ],
+      "box": [
+       1,
+       0.8,
+       0.6
+      ],
+      "espelho": [
+       1,
+       0.8,
+       0.6
+      ],
+      "topo": [
+       1,
+       0.8,
+       0.6
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "piso": [
+       1,
+       0.8,
+       0.6
+      ]
+     }
+    },
+    "Banho": {
+     "niveis": {
+      "geral": 30,
+      "box": 70,
+      "espelho": 40,
+      "topo": 0,
+      "parede": 60,
+      "piso": 30
+     },
+     "kelvin": {
+      "geral": 2700,
+      "box": 2700,
+      "espelho": 2700,
+      "topo": 2700,
+      "parede": 2700,
+      "piso": 2700
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.74,
+       0.5
+      ],
+      "box": [
+       1,
+       0.74,
+       0.5
+      ],
+      "espelho": [
+       1,
+       0.74,
+       0.5
+      ],
+      "topo": [
+       1,
+       0.74,
+       0.5
+      ],
+      "parede": [
+       1,
+       0.74,
+       0.5
+      ],
+      "piso": [
+       1,
+       0.74,
+       0.5
+      ]
+     }
+    },
+    "Banho relaxante": {
+     "niveis": {
+      "geral": 0,
+      "box": 0,
+      "espelho": 10,
+      "topo": 0,
+      "parede": 50,
+      "piso": 60
+     },
+     "kelvin": {
+      "geral": 2200,
+      "box": 2200,
+      "espelho": 2200,
+      "topo": 2200,
+      "parede": 2200,
+      "piso": 2200
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.62,
+       0.34
+      ],
+      "box": [
+       1,
+       0.62,
+       0.34
+      ],
+      "espelho": [
+       1,
+       0.62,
+       0.34
+      ],
+      "topo": [
+       1,
+       0.62,
+       0.34
+      ],
+      "parede": [
+       1,
+       0.62,
+       0.34
+      ],
+      "piso": [
+       1,
+       0.62,
+       0.34
+      ]
+     }
+    },
+    "Limpeza": {
+     "niveis": {
+      "geral": 100,
+      "box": 100,
+      "espelho": 100,
+      "topo": 100,
+      "parede": 100,
+      "piso": 100
+     },
+     "kelvin": {
+      "geral": 4000,
+      "box": 4000,
+      "espelho": 4000,
+      "topo": 4000,
+      "parede": 4000,
+      "piso": 4000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.93,
+       0.85
+      ],
+      "box": [
+       1,
+       0.93,
+       0.85
+      ],
+      "espelho": [
+       1,
+       0.93,
+       0.85
+      ],
+      "topo": [
+       1,
+       0.93,
+       0.85
+      ],
+      "parede": [
+       1,
+       0.93,
+       0.85
+      ],
+      "piso": [
+       1,
+       0.93,
+       0.85
+      ]
+     }
+    },
+    "Madrugada": {
+     "niveis": {
+      "geral": 0,
+      "box": 0,
+      "espelho": 0,
+      "topo": 0,
+      "parede": 0,
+      "piso": 70
+     },
+     "kelvin": {
+      "geral": 2000,
+      "box": 2000,
+      "espelho": 2000,
+      "topo": 2000,
+      "parede": 2000,
+      "piso": 2000
+     },
+     "cor": {
+      "geral": [
+       1,
+       0.56,
+       0.26
+      ],
+      "box": [
+       1,
+       0.56,
+       0.26
+      ],
+      "espelho": [
+       1,
+       0.56,
+       0.26
+      ],
+      "topo": [
+       1,
+       0.56,
+       0.26
+      ],
+      "parede": [
+       1,
+       0.56,
+       0.26
+      ],
+      "piso": [
+       1,
+       0.56,
+       0.26
+      ]
+     }
+    }
+   }
+  }
+ },
+ "casa": {
+  "Manha": {
+   "Sala": "Dia",
+   "Hall": "Dia",
+   "Cozinha": "Manha",
+   "Varanda": "Apagada",
+   "Quarto": "Apagada",
+   "Suite": "Dia",
+   "Banho social": "Manha",
+   "Banho suite": "Manha",
+   "Janela": "Manha",
+   "Cortinas": "Abertas"
+  },
+  "Dia": {
+   "Sala": "Dia",
+   "Hall": "Dia",
+   "Cozinha": "Apagada",
+   "Varanda": "Apagada",
+   "Quarto": "Apagada",
+   "Suite": "Apagada",
+   "Banho social": "Apagada",
+   "Banho suite": "Apagada",
+   "Janela": "Dia",
+   "Cortinas": "Abertas"
+  },
+  "Cozinhar de dia": {
+   "Sala": "Dia",
+   "Hall": "Dia",
+   "Cozinha": "Cozinhar de dia",
+   "Varanda": null,
+   "Quarto": null,
+   "Suite": null,
+   "Banho social": null,
+   "Banho suite": null,
+   "Janela": "Dia",
+   "Cortinas": null
+  },
+  "Cozinhar a noite": {
+   "Sala": "Relaxar",
+   "Hall": "Passagem",
+   "Cozinha": "Cozinhar a noite",
+   "Varanda": null,
+   "Quarto": null,
+   "Suite": null,
+   "Banho social": null,
+   "Banho suite": null,
+   "Janela": "Noite",
+   "Cortinas": null
+  },
+  "Trabalho de dia": {
+   "Sala": null,
+   "Hall": null,
+   "Cozinha": null,
+   "Varanda": null,
+   "Quarto": "Trabalho de dia",
+   "Suite": null,
+   "Banho social": null,
+   "Banho suite": null,
+   "Janela": "Dia",
+   "Cortinas": "Abertas"
+  },
+  "Trabalho a noite": {
+   "Sala": null,
+   "Hall": null,
+   "Cozinha": null,
+   "Varanda": null,
+   "Quarto": "Trabalho a noite",
+   "Suite": null,
+   "Banho social": null,
+   "Banho suite": null,
+   "Janela": "Noite",
+   "Cortinas": null
+  },
+  "Visita: chegada": {
+   "Sala": "Visita: chegada",
+   "Hall": "Passagem",
+   "Cozinha": "Visita: chegada",
+   "Varanda": "Receber",
+   "Quarto": "Visita no sofa",
+   "Suite": "Relaxar",
+   "Banho social": "Rotina a noite",
+   "Banho suite": "Apagada",
+   "Janela": null,
+   "Cortinas": null
+  },
+  "Visita: mesa": {
+   "Sala": "Visita: mesa",
+   "Hall": "Suave",
+   "Cozinha": "Visita: mesa",
+   "Varanda": "Receber",
+   "Quarto": "Apagada",
+   "Suite": "Apagada",
+   "Banho social": "Rotina a noite",
+   "Banho suite": "Apagada",
+   "Janela": null,
+   "Cortinas": null
+  },
+  "Visita: fim de noite": {
+   "Sala": "Visita: fim de noite",
+   "Hall": "Suave",
+   "Cozinha": "Fundo da sala",
+   "Varanda": "Relaxar",
+   "Quarto": "Apagada",
+   "Suite": "Relaxar",
+   "Banho social": "Rotina a noite",
+   "Banho suite": "Apagada",
+   "Janela": "Noite",
+   "Cortinas": "Fechadas"
+  },
+  "Filme": {
+   "Sala": "Filme",
+   "Hall": "Apagada",
+   "Cozinha": "Apagada",
+   "Varanda": "Apagada",
+   "Quarto": "Apagada",
+   "Suite": "Apagada",
+   "Banho social": "Madrugada",
+   "Banho suite": "Apagada",
+   "Janela": "Noite",
+   "Cortinas": "Fechadas"
+  },
+  "Leitura": {
+   "Sala": "Leitura",
+   "Hall": "Suave",
+   "Cozinha": "Fundo da sala",
+   "Varanda": "Apagada",
+   "Quarto": "Apagada",
+   "Suite": "Leitura",
+   "Banho social": null,
+   "Banho suite": null,
+   "Janela": null,
+   "Cortinas": null
+  },
+  "Vestir de dia": {
+   "Sala": null,
+   "Hall": null,
+   "Cozinha": null,
+   "Varanda": null,
+   "Quarto": null,
+   "Suite": "Vestir de dia",
+   "Banho social": "Manha",
+   "Banho suite": "Manha",
+   "Janela": "Dia",
+   "Cortinas": null
+  },
+  "Vestir a noite": {
+   "Sala": null,
+   "Hall": null,
+   "Cozinha": null,
+   "Varanda": null,
+   "Quarto": null,
+   "Suite": "Vestir a noite",
+   "Banho social": "Rotina a noite",
+   "Banho suite": "Rotina a noite",
+   "Janela": "Noite",
+   "Cortinas": "Fechadas"
+  },
+  "Banho relaxante": {
+   "Sala": null,
+   "Hall": null,
+   "Cozinha": null,
+   "Varanda": null,
+   "Quarto": null,
+   "Suite": "Relaxar",
+   "Banho social": "Banho relaxante",
+   "Banho suite": "Banho relaxante",
+   "Janela": "Noite",
+   "Cortinas": "Fechadas"
+  },
+  "Relaxar": {
+   "Sala": "Relaxar",
+   "Hall": "Suave",
+   "Cozinha": "Fundo da sala",
+   "Varanda": "Relaxar",
+   "Quarto": "Relaxar",
+   "Suite": "Relaxar",
+   "Banho social": "Banho relaxante",
+   "Banho suite": "Banho relaxante",
+   "Janela": "Noite",
+   "Cortinas": "Fechadas"
+  },
+  "Madrugada": {
+   "Sala": "Madrugada",
+   "Hall": "Madrugada",
+   "Cozinha": "Madrugada",
+   "Varanda": "Apagada",
+   "Quarto": "Madrugada",
+   "Suite": "Madrugada",
+   "Banho social": "Madrugada",
+   "Banho suite": "Madrugada",
+   "Janela": "Noite",
+   "Cortinas": "Fechadas"
+  },
+  "Saida": {
+   "Sala": "Apagada",
+   "Hall": "Apagada",
+   "Cozinha": "Apagada",
+   "Varanda": "Apagada",
+   "Quarto": "Apagada",
+   "Suite": "Apagada",
+   "Banho social": "Apagada",
+   "Banho suite": "Apagada",
+   "Janela": null,
+   "Cortinas": "Fechadas"
+  },
+  "Limpeza": {
+   "Sala": "Limpeza",
+   "Hall": "Limpeza",
+   "Cozinha": "Limpeza",
+   "Varanda": "Limpeza",
+   "Quarto": "Limpeza",
+   "Suite": "Limpeza",
+   "Banho social": "Limpeza",
+   "Banho suite": "Limpeza",
+   "Janela": "Dia",
+   "Cortinas": "Abertas"
+  }
+ },
+ "janela": {
+  "Manha": {
+   "forca": 0.7,
+   "cor": [
+    1,
+    0.93,
+    0.82
+   ]
+  },
+  "Dia": {
+   "forca": 1,
+   "cor": [
+    1,
+    1,
+    1
+   ]
+  },
+  "Fim de tarde": {
+   "forca": 0.35,
+   "cor": [
+    1,
+    0.72,
+    0.45
+   ]
+  },
+  "Noite": {
+   "forca": 0.002,
+   "cor": [
+    0.3,
+    0.5,
+    1
+   ]
+  }
+ },
+ "cortinas": [
+  "Abertas",
+  "Fechadas"
+ ]
+}

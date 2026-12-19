@@ -1,0 +1,529 @@
+{
+ "LUZ Banho social box": [
+  "Banho social",
+  "box"
+ ],
+ "LUZ Banho social espelho": [
+  "Banho social",
+  "espelho"
+ ],
+ "LUZ Banho social geral": [
+  "Banho social",
+  "geral"
+ ],
+ "LUZ Banho social parede": [
+  "Banho social",
+  "parede"
+ ],
+ "LUZ Banho social piso": [
+  "Banho social",
+  "piso"
+ ],
+ "LUZ Banho social topo": [
+  "Banho social",
+  "topo"
+ ],
+ "LUZ Banho suite box": [
+  "Banho suite",
+  "box"
+ ],
+ "LUZ Banho suite espelho": [
+  "Banho suite",
+  "espelho"
+ ],
+ "LUZ Banho suite geral": [
+  "Banho suite",
+  "geral"
+ ],
+ "LUZ Banho suite parede": [
+  "Banho suite",
+  "parede"
+ ],
+ "LUZ Banho suite piso": [
+  "Banho suite",
+  "piso"
+ ],
+ "LUZ Banho suite topo": [
+  "Banho suite",
+  "topo"
+ ],
+ "LUZ Cozinha bancada": [
+  "Cozinha",
+  "bancada"
+ ],
+ "LUZ Cozinha geral": [
+  "Cozinha",
+  "geral"
+ ],
+ "LUZ Cozinha pendentes": [
+  "Cozinha",
+  "pendentes"
+ ],
+ "LUZ Cozinha sanca": [
+  "Cozinha",
+  "sanca"
+ ],
+ "LUZ Cozinha tanque": [
+  "Cozinha",
+  "tanque"
+ ],
+ "LUZ Hall balizador": [
+  "Hall",
+  "balizador"
+ ],
+ "LUZ Hall geral": [
+  "Hall",
+  "geral"
+ ],
+ "LUZ Quarto balizador": [
+  "Quarto",
+  "balizador"
+ ],
+ "LUZ Quarto braco": [
+  "Quarto",
+  "braco"
+ ],
+ "LUZ Quarto central": [
+  "Quarto",
+  "central"
+ ],
+ "LUZ Quarto estante": [
+  "Quarto",
+  "estante"
+ ],
+ "LUZ Quarto linha": [
+  "Quarto",
+  "linha"
+ ],
+ "LUZ Quarto mesa": [
+  "Quarto",
+  "mesa"
+ ],
+ "LUZ Quarto monitor": [
+  "Quarto",
+  "monitor"
+ ],
+ "LUZ Quarto prateleiras": [
+  "Quarto",
+  "prateleiras"
+ ],
+ "LUZ Quarto quadros": [
+  "Quarto",
+  "quadros"
+ ],
+ "LUZ Sala abajur": [
+  "Sala",
+  "abajur"
+ ],
+ "LUZ Sala circulacao": [
+  "Sala",
+  "circulacao"
+ ],
+ "LUZ Sala geral": [
+  "Sala",
+  "geral"
+ ],
+ "LUZ Sala leitura": [
+  "Sala",
+  "leitura"
+ ],
+ "LUZ Sala parede": [
+  "Sala",
+  "parede"
+ ],
+ "LUZ Sala quadro": [
+  "Sala",
+  "quadro"
+ ],
+ "LUZ Sala tv": [
+  "Sala",
+  "tv"
+ ],
+ "LUZ Suite armario": [
+  "Suite",
+  "armario"
+ ],
+ "LUZ Suite balizador": [
+  "Suite",
+  "balizador"
+ ],
+ "LUZ Suite cabeceira": [
+  "Suite",
+  "cabeceira"
+ ],
+ "LUZ Suite cortina": [
+  "Suite",
+  "cortina"
+ ],
+ "LUZ Suite geral": [
+  "Suite",
+  "geral"
+ ],
+ "LUZ Suite leitor janela": [
+  "Suite",
+  "leitor janela"
+ ],
+ "LUZ Suite leitor porta": [
+  "Suite",
+  "leitor porta"
+ ],
+ "LUZ Suite pendentes": [
+  "Suite",
+  "pendentes"
+ ],
+ "LUZ Suite penteadeira": [
+  "Suite",
+  "penteadeira"
+ ],
+ "LUZ Suite vitrine": [
+  "Suite",
+  "vitrine"
+ ],
+ "LUZ Varanda geral": [
+  "Varanda",
+  "geral"
+ ],
+ "LUZ Varanda parede": [
+  "Varanda",
+  "parede"
+ ],
+ "Suite espelho capsula LED": [
+  "Suite",
+  "espelho"
+ ],
+ "LUZ Sala geral #Luz Sala - geral 1": [
+  "Sala",
+  "geral",
+  "Luz Sala - geral 1"
+ ],
+ "LUZ Sala geral #Luz Sala - geral 2": [
+  "Sala",
+  "geral",
+  "Luz Sala - geral 2"
+ ],
+ "LUZ Sala circulacao #Luz Sala - circulacao 1": [
+  "Sala",
+  "circulacao",
+  "Luz Sala - circulacao 1"
+ ],
+ "LUZ Sala circulacao #Luz Sala - circulacao 2": [
+  "Sala",
+  "circulacao",
+  "Luz Sala - circulacao 2"
+ ],
+ "LUZ Sala parede #Luz Sala - parede 1": [
+  "Sala",
+  "parede",
+  "Luz Sala - parede 1"
+ ],
+ "LUZ Sala parede #Luz Sala - parede 2": [
+  "Sala",
+  "parede",
+  "Luz Sala - parede 2"
+ ],
+ "LUZ Sala parede #Luz Sala - parede 3": [
+  "Sala",
+  "parede",
+  "Luz Sala - parede 3"
+ ],
+ "LUZ Sala quadro #Luz Sala - quadro 1": [
+  "Sala",
+  "quadro",
+  "Luz Sala - quadro 1"
+ ],
+ "LUZ Sala tv #Luz Sala - tv cima": [
+  "Sala",
+  "tv",
+  "Luz Sala - tv cima"
+ ],
+ "LUZ Sala tv #Luz Sala - tv baixo": [
+  "Sala",
+  "tv",
+  "Luz Sala - tv baixo"
+ ],
+ "LUZ Sala abajur #Luz Sala - abajur": [
+  "Sala",
+  "abajur",
+  "Luz Sala - abajur"
+ ],
+ "LUZ Sala leitura #Luz Sala - leitura leitor": [
+  "Sala",
+  "leitura",
+  "Luz Sala - leitura leitor"
+ ],
+ "LUZ Hall geral #Luz Hall - geral 1": [
+  "Hall",
+  "geral",
+  "Luz Hall - geral 1"
+ ],
+ "LUZ Hall balizador #Luz Hall - balizador led": [
+  "Hall",
+  "balizador",
+  "Luz Hall - balizador led"
+ ],
+ "LUZ Cozinha geral #Luz Cozinha - geral linear 1": [
+  "Cozinha",
+  "geral",
+  "Luz Cozinha - geral linear 1"
+ ],
+ "LUZ Cozinha geral #Luz Cozinha - geral linear 2": [
+  "Cozinha",
+  "geral",
+  "Luz Cozinha - geral linear 2"
+ ],
+ "LUZ Cozinha pendentes #Luz Cozinha - pendente 1": [
+  "Cozinha",
+  "pendentes",
+  "Luz Cozinha - pendente 1"
+ ],
+ "LUZ Cozinha pendentes #Luz Cozinha - pendente 2": [
+  "Cozinha",
+  "pendentes",
+  "Luz Cozinha - pendente 2"
+ ],
+ "LUZ Cozinha sanca #Luz Cozinha - sanca fita": [
+  "Cozinha",
+  "sanca",
+  "Luz Cozinha - sanca fita"
+ ],
+ "LUZ Cozinha bancada #Luz Cozinha - bancada fita": [
+  "Cozinha",
+  "bancada",
+  "Luz Cozinha - bancada fita"
+ ],
+ "LUZ Cozinha tanque #Luz Cozinha - tanque 1": [
+  "Cozinha",
+  "tanque",
+  "Luz Cozinha - tanque 1"
+ ],
+ "LUZ Varanda geral #Luz Varanda - geral 1": [
+  "Varanda",
+  "geral",
+  "Luz Varanda - geral 1"
+ ],
+ "LUZ Varanda geral #Luz Varanda - geral 2": [
+  "Varanda",
+  "geral",
+  "Luz Varanda - geral 2"
+ ],
+ "LUZ Varanda parede #Luz Varanda - parede fita": [
+  "Varanda",
+  "parede",
+  "Luz Varanda - parede fita"
+ ],
+ "LUZ Suite geral #Luz Suite - geral 1": [
+  "Suite",
+  "geral",
+  "Luz Suite - geral 1"
+ ],
+ "LUZ Suite geral #Luz Suite - geral 2": [
+  "Suite",
+  "geral",
+  "Luz Suite - geral 2"
+ ],
+ "LUZ Suite geral #Luz Suite - geral 3": [
+  "Suite",
+  "geral",
+  "Luz Suite - geral 3"
+ ],
+ "LUZ Suite leitor porta #Luz Suite - leitor porta facho": [
+  "Suite",
+  "leitor porta",
+  "Luz Suite - leitor porta facho"
+ ],
+ "LUZ Suite leitor janela #Luz Suite - leitor janela facho": [
+  "Suite",
+  "leitor janela",
+  "Luz Suite - leitor janela facho"
+ ],
+ "LUZ Suite armario #Luz Suite - armario 1": [
+  "Suite",
+  "armario",
+  "Luz Suite - armario 1"
+ ],
+ "LUZ Suite armario #Luz Suite - armario 2": [
+  "Suite",
+  "armario",
+  "Luz Suite - armario 2"
+ ],
+ "LUZ Suite cabeceira #Luz Suite - cabeceira fita": [
+  "Suite",
+  "cabeceira",
+  "Luz Suite - cabeceira fita"
+ ],
+ "LUZ Suite cortina #Luz Suite - cortina fita": [
+  "Suite",
+  "cortina",
+  "Luz Suite - cortina fita"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 1": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 1"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 2": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 2"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 3": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 3"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 4": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 4"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 5": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 5"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 6": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 6"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 7": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 7"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 8": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 8"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 9": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 9"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 10": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 10"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 11": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 11"
+ ],
+ "LUZ Suite vitrine #Luz Suite - vitrine fita 12": [
+  "Suite",
+  "vitrine",
+  "Luz Suite - vitrine fita 12"
+ ],
+ "LUZ Suite pendentes #Luz Suite - pendente 1": [
+  "Suite",
+  "pendentes",
+  "Luz Suite - pendente 1"
+ ],
+ "LUZ Suite balizador #Luz Suite - balizador led": [
+  "Suite",
+  "balizador",
+  "Luz Suite - balizador led"
+ ],
+ "LUZ Suite balizador #Luz Suite - balizador criado": [
+  "Suite",
+  "balizador",
+  "Luz Suite - balizador criado"
+ ],
+ "LUZ Banho social geral #Luz Banho social - geral 1": [
+  "Banho social",
+  "geral",
+  "Luz Banho social - geral 1"
+ ],
+ "LUZ Banho social box #Luz Banho social - box 1": [
+  "Banho social",
+  "box",
+  "Luz Banho social - box 1"
+ ],
+ "LUZ Banho social parede #Luz Banho social - parede fita": [
+  "Banho social",
+  "parede",
+  "Luz Banho social - parede fita"
+ ],
+ "LUZ Banho social piso #Luz Banho social - piso fita": [
+  "Banho social",
+  "piso",
+  "Luz Banho social - piso fita"
+ ],
+ "LUZ Banho social topo #Luz Banho social - topo fita": [
+  "Banho social",
+  "topo",
+  "Luz Banho social - topo fita"
+ ],
+ "LUZ Banho suite geral #Luz Banho suite - geral 1": [
+  "Banho suite",
+  "geral",
+  "Luz Banho suite - geral 1"
+ ],
+ "LUZ Banho suite box #Luz Banho suite - box 1": [
+  "Banho suite",
+  "box",
+  "Luz Banho suite - box 1"
+ ],
+ "LUZ Banho suite parede #Luz Banho suite - parede fita": [
+  "Banho suite",
+  "parede",
+  "Luz Banho suite - parede fita"
+ ],
+ "LUZ Banho suite piso #Luz Banho suite - piso fita": [
+  "Banho suite",
+  "piso",
+  "Luz Banho suite - piso fita"
+ ],
+ "LUZ Banho suite topo #Luz Banho suite - topo fita": [
+  "Banho suite",
+  "topo",
+  "Luz Banho suite - topo fita"
+ ],
+ "LUZ Quarto prateleiras #Luz Quarto - prateleiras fita 1.76": [
+  "Quarto",
+  "prateleiras",
+  "Luz Quarto - prateleiras fita 1.76"
+ ],
+ "LUZ Quarto prateleiras #Luz Quarto - prateleiras fita 1.33": [
+  "Quarto",
+  "prateleiras",
+  "Luz Quarto - prateleiras fita 1.33"
+ ],
+ "LUZ Quarto prateleiras #Luz Quarto - prateleiras fita 0.93": [
+  "Quarto",
+  "prateleiras",
+  "Luz Quarto - prateleiras fita 0.93"
+ ],
+ "LUZ Quarto mesa #Luz Quarto - mesa fita": [
+  "Quarto",
+  "mesa",
+  "Luz Quarto - mesa fita"
+ ],
+ "LUZ Quarto balizador #Luz Quarto - balizador led": [
+  "Quarto",
+  "balizador",
+  "Luz Quarto - balizador led"
+ ],
+ "LUZ Quarto quadros #Luz Quarto - quadros 1": [
+  "Quarto",
+  "quadros",
+  "Luz Quarto - quadros 1"
+ ],
+ "LUZ Quarto quadros #Luz Quarto - quadros 2": [
+  "Quarto",
+  "quadros",
+  "Luz Quarto - quadros 2"
+ ],
+ "LUZ Quarto linha #Luz Quarto - linha fita": [
+  "Quarto",
+  "linha",
+  "Luz Quarto - linha fita"
+ ],
+ "LUZ Quarto braco #Luz Quarto - braco leitor": [
+  "Quarto",
+  "braco",
+  "Luz Quarto - braco leitor"
+ ]
+}

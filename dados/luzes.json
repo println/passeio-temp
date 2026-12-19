@@ -1,0 +1,3187 @@
+[
+ {
+  "comodo": "Quarto",
+  "circuito": "central",
+  "tipo": "SPOT",
+  "pos": [
+   -0.2,
+   2.462,
+   -1.65
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 210.0,
+  "membros": [
+   "Luz quarto - facho central"
+  ],
+  "membros_pos": [
+   [
+    -0.2,
+    2.462,
+    -1.65
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz quarto - facho central",
+    "n": 1,
+    "w": 210.0,
+    "pos": [
+     -0.2,
+     2.462,
+     -1.65
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.3963,
+    "suave": 0.75
+   }
+  ],
+  "abertura": 1.3963,
+  "suave": 0.75
+ },
+ {
+  "comodo": "Quarto",
+  "circuito": "estante",
+  "tipo": "SPOT",
+  "pos": [
+   0.55,
+   2.462,
+   -1.42
+  ],
+  "dir": [
+   0.0,
+   -0.8776,
+   0.4794
+  ],
+  "w": 135.0,
+  "membros": [
+   "Luz quarto - facho estante"
+  ],
+  "membros_pos": [
+   [
+    0.55,
+    2.462,
+    -1.42
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz quarto - facho estante",
+    "n": 1,
+    "w": 135.0,
+    "pos": [
+     0.55,
+     2.462,
+     -1.42
+    ],
+    "dir": [
+     -0.0,
+     -0.8776,
+     0.4794
+    ],
+    "abertura": 1.0123,
+    "suave": 0.75
+   }
+  ],
+  "abertura": 1.0123,
+  "suave": 0.75
+ },
+ {
+  "comodo": "Quarto",
+  "circuito": "monitor",
+  "tipo": "AREA",
+  "pos": [
+   -1.516,
+   1.4925,
+   -1.965
+  ],
+  "dir": [
+   0.435,
+   -0.9004,
+   0.0
+  ],
+  "w": 6.5,
+  "membros": [
+   "Luz quarto - barra do monitor facho"
+  ],
+  "membros_pos": [
+   [
+    -1.516,
+    1.4925,
+    -1.965
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz quarto - barra do monitor facho",
+    "n": 1,
+    "w": 6.5,
+    "pos": [
+     -1.516,
+     1.4925,
+     -1.965
+    ],
+    "dir": [
+     0.435,
+     -0.9004,
+     0.0
+    ],
+    "eixo": [
+     -0.9004,
+     -0.435,
+     -0.0
+    ],
+    "largura": 0.1,
+    "altura": 0.42
+   }
+  ],
+  "eixo": [
+   -0.9004,
+   -0.435,
+   -0.0
+  ],
+  "largura": 0.2,
+  "altura": 0.42,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Sala",
+  "circuito": "geral",
+  "tipo": "SPOT",
+  "pos": [
+   0.525,
+   2.428,
+   1.1
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 500.0,
+  "membros": [
+   "Luz Sala - geral 1",
+   "Luz Sala - geral 2"
+  ],
+  "membros_pos": [
+   [
+    0.1,
+    2.428,
+    1.1
+   ],
+   [
+    0.95,
+    2.428,
+    1.1
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Sala - geral 1",
+    "n": 1,
+    "w": 250.0,
+    "pos": [
+     0.1,
+     2.428,
+     1.1
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.2217,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Sala - geral 2",
+    "n": 2,
+    "w": 250.0,
+    "pos": [
+     0.95,
+     2.428,
+     1.1
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.2217,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.2217,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Sala",
+  "circuito": "circulacao",
+  "tipo": "SPOT",
+  "pos": [
+   1.94,
+   2.428,
+   0.825
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 400.0,
+  "membros": [
+   "Luz Sala - circulacao 1",
+   "Luz Sala - circulacao 2"
+  ],
+  "membros_pos": [
+   [
+    1.95,
+    2.428,
+    2.2
+   ],
+   [
+    1.93,
+    2.428,
+    -0.55
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Sala - circulacao 1",
+    "n": 1,
+    "w": 200.0,
+    "pos": [
+     1.95,
+     2.428,
+     2.2
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.2217,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Sala - circulacao 2",
+    "n": 2,
+    "w": 200.0,
+    "pos": [
+     1.93,
+     2.428,
+     -0.55
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.2217,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.2217,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Sala",
+  "circuito": "parede",
+  "tipo": "SPOT",
+  "pos": [
+   0.35,
+   2.428,
+   2.05
+  ],
+  "dir": [
+   -0.0,
+   -0.774,
+   0.6332
+  ],
+  "w": 390.0,
+  "membros": [
+   "Luz Sala - parede 1",
+   "Luz Sala - parede 2",
+   "Luz Sala - parede 3"
+  ],
+  "membros_pos": [
+   [
+    -0.3,
+    2.428,
+    2.05
+   ],
+   [
+    0.35,
+    2.428,
+    2.05
+   ],
+   [
+    1.0,
+    2.428,
+    2.05
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Sala - parede 1",
+    "n": 1,
+    "w": 130.0,
+    "pos": [
+     -0.3,
+     2.428,
+     2.05
+    ],
+    "dir": [
+     -0.0,
+     -0.774,
+     0.6332
+    ],
+    "abertura": 1.4835,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Sala - parede 2",
+    "n": 2,
+    "w": 130.0,
+    "pos": [
+     0.35,
+     2.428,
+     2.05
+    ],
+    "dir": [
+     -0.0,
+     -0.774,
+     0.6332
+    ],
+    "abertura": 1.4835,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Sala - parede 3",
+    "n": 3,
+    "w": 130.0,
+    "pos": [
+     1.0,
+     2.428,
+     2.05
+    ],
+    "dir": [
+     -0.0,
+     -0.774,
+     0.6332
+    ],
+    "abertura": 1.4835,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.4835,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Sala",
+  "circuito": "quadro",
+  "tipo": "SPOT",
+  "pos": [
+   2.85,
+   2.266,
+   0.81
+  ],
+  "dir": [
+   -0.1897,
+   -0.5328,
+   -0.8247
+  ],
+  "w": 110.0,
+  "membros": [
+   "Luz Sala - quadro 1"
+  ],
+  "membros_pos": [
+   [
+    2.85,
+    2.266,
+    0.81
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Sala - quadro 1",
+    "n": 1,
+    "w": 110.0,
+    "pos": [
+     2.85,
+     2.266,
+     0.81
+    ],
+    "dir": [
+     -0.1897,
+     -0.5328,
+     -0.8247
+    ],
+    "abertura": 0.5236,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 0.5236,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Sala",
+  "circuito": "tv",
+  "tipo": "AREA",
+  "pos": [
+   0.375,
+   1.3187,
+   -0.1736
+  ],
+  "dir": [
+   0.0,
+   0.2397,
+   -0.9708
+  ],
+  "w": 6.075,
+  "membros": [
+   "Luz Sala - tv cima",
+   "Luz Sala - tv baixo"
+  ],
+  "membros_pos": [
+   [
+    0.375,
+    1.6686,
+    -0.1736
+   ],
+   [
+    0.375,
+    0.8814,
+    -0.1736
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Sala - tv cima",
+    "n": 1,
+    "w": 3.375,
+    "pos": [
+     0.375,
+     1.6686,
+     -0.1736
+    ],
+    "dir": [
+     -0.0,
+     0.9119,
+     -0.4104
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 1.35,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Sala - tv baixo",
+    "n": 2,
+    "w": 2.7,
+    "pos": [
+     0.375,
+     0.8814,
+     -0.1736
+    ],
+    "dir": [
+     -0.0,
+     -0.9119,
+     -0.4104
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 1.35,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 2.7,
+  "altura": 0.04,
+  "n_fitas": 2
+ },
+ {
+  "comodo": "Sala",
+  "circuito": "abajur",
+  "tipo": "POINT",
+  "pos": [
+   1.17,
+   0.818,
+   -0.03
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 14.0,
+  "membros": [
+   "Luz Sala - abajur"
+  ],
+  "membros_pos": [
+   [
+    1.17,
+    0.818,
+    -0.03
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Sala - abajur",
+    "n": 1,
+    "w": 14.0,
+    "pos": [
+     1.17,
+     0.818,
+     -0.03
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ {
+  "comodo": "Sala",
+  "circuito": "leitura",
+  "tipo": "SPOT",
+  "pos": [
+   1.1,
+   1.42,
+   2.36
+  ],
+  "dir": [
+   -0.4306,
+   -0.7932,
+   -0.4306
+  ],
+  "w": 280.0,
+  "membros": [
+   "Luz Sala - leitura leitor"
+  ],
+  "membros_pos": [
+   [
+    1.1,
+    1.42,
+    2.36
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Sala - leitura leitor",
+    "n": 1,
+    "w": 280.0,
+    "pos": [
+     1.1,
+     1.42,
+     2.36
+    ],
+    "dir": [
+     -0.4306,
+     -0.7932,
+     -0.4306
+    ],
+    "abertura": 1.2217,
+    "suave": 0.7
+   }
+  ],
+  "abertura": 1.2217,
+  "suave": 0.7
+ },
+ {
+  "comodo": "Hall",
+  "circuito": "geral",
+  "tipo": "SPOT",
+  "pos": [
+   -1.2,
+   2.428,
+   0.25
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 170.0,
+  "membros": [
+   "Luz Hall - geral 1"
+  ],
+  "membros_pos": [
+   [
+    -1.2,
+    2.428,
+    0.25
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Hall - geral 1",
+    "n": 1,
+    "w": 170.0,
+    "pos": [
+     -1.2,
+     2.428,
+     0.25
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.3963,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.3963,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Hall",
+  "circuito": "balizador",
+  "tipo": "AREA",
+  "pos": [
+   -0.76,
+   0.2814,
+   -0.1882
+  ],
+  "dir": [
+   0.0,
+   -0.8944,
+   0.4472
+  ],
+  "w": 0.72,
+  "membros": [
+   "Luz Hall - balizador led"
+  ],
+  "membros_pos": [
+   [
+    -0.76,
+    0.2814,
+    -0.1882
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Hall - balizador led",
+    "n": 1,
+    "w": 0.72,
+    "pos": [
+     -0.76,
+     0.2814,
+     -0.1882
+    ],
+    "dir": [
+     -0.0,
+     -0.8944,
+     0.4472
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 0.1,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 0.2,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Cozinha",
+  "circuito": "geral",
+  "tipo": "SPOT",
+  "pos": [
+   3.74,
+   2.263,
+   0.69
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 400.0,
+  "membros": [
+   "Luz Cozinha - geral linear 1",
+   "Luz Cozinha - geral linear 2"
+  ],
+  "membros_pos": [
+   [
+    3.74,
+    2.263,
+    1.2
+   ],
+   [
+    3.74,
+    2.263,
+    0.18
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Cozinha - geral linear 1",
+    "n": 1,
+    "w": 200.0,
+    "pos": [
+     3.74,
+     2.263,
+     1.2
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.7453,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Cozinha - geral linear 2",
+    "n": 2,
+    "w": 200.0,
+    "pos": [
+     3.74,
+     2.263,
+     0.18
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.7453,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.7453,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Cozinha",
+  "circuito": "pendentes",
+  "tipo": "SPOT",
+  "pos": [
+   2.48,
+   1.765,
+   0.6
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 120.0,
+  "membros": [
+   "Luz Cozinha - pendente 1",
+   "Luz Cozinha - pendente 2"
+  ],
+  "membros_pos": [
+   [
+    2.48,
+    1.765,
+    0.95
+   ],
+   [
+    2.48,
+    1.765,
+    0.25
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Cozinha - pendente 1",
+    "n": 1,
+    "w": 60.0,
+    "pos": [
+     2.48,
+     1.765,
+     0.95
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.9199,
+    "suave": 0.9
+   },
+   {
+    "nome": "Luz Cozinha - pendente 2",
+    "n": 2,
+    "w": 60.0,
+    "pos": [
+     2.48,
+     1.765,
+     0.25
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.9199,
+    "suave": 0.9
+   }
+  ],
+  "abertura": 1.9199,
+  "suave": 0.9
+ },
+ {
+  "comodo": "Cozinha",
+  "circuito": "sanca",
+  "tipo": "AREA",
+  "pos": [
+   2.3482,
+   2.3586,
+   0.975
+  ],
+  "dir": [
+   -0.4472,
+   0.8944,
+   0.0
+  ],
+  "w": 26.11,
+  "membros": [
+   "Luz Cozinha - sanca fita"
+  ],
+  "membros_pos": [
+   [
+    2.3482,
+    2.3586,
+    0.975
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Cozinha - sanca fita",
+    "n": 1,
+    "w": 26.11,
+    "pos": [
+     2.3482,
+     2.3586,
+     0.975
+    ],
+    "dir": [
+     -0.4472,
+     0.8944,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 3.73,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 3.0,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Cozinha",
+  "circuito": "bancada",
+  "tipo": "AREA",
+  "pos": [
+   4.3707,
+   1.4842,
+   0.6375
+  ],
+  "dir": [
+   -0.3304,
+   -0.9439,
+   0.0
+  ],
+  "w": 44.76,
+  "membros": [
+   "Luz Cozinha - bancada fita"
+  ],
+  "membros_pos": [
+   [
+    4.3707,
+    1.4842,
+    0.6375
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Cozinha - bancada fita",
+    "n": 1,
+    "w": 44.76,
+    "pos": [
+     4.3707,
+     1.4842,
+     0.6375
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 1.865,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 1.865,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Cozinha",
+  "circuito": "tanque",
+  "tipo": "SPOT",
+  "pos": [
+   3.54,
+   2.266,
+   -0.6
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 170.0,
+  "membros": [
+   "Luz Cozinha - tanque 1"
+  ],
+  "membros_pos": [
+   [
+    3.54,
+    2.266,
+    -0.6
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Cozinha - tanque 1",
+    "n": 1,
+    "w": 170.0,
+    "pos": [
+     3.54,
+     2.266,
+     -0.6
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.5708,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.5708,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Varanda",
+  "circuito": "geral",
+  "tipo": "SPOT",
+  "pos": [
+   2.6,
+   2.425,
+   -1.7
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 380.0,
+  "membros": [
+   "Luz Varanda - geral 1",
+   "Luz Varanda - geral 2"
+  ],
+  "membros_pos": [
+   [
+    2.0,
+    2.425,
+    -1.7
+   ],
+   [
+    3.2,
+    2.425,
+    -1.7
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Varanda - geral 1",
+    "n": 1,
+    "w": 190.0,
+    "pos": [
+     2.0,
+     2.425,
+     -1.7
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.5708,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Varanda - geral 2",
+    "n": 2,
+    "w": 190.0,
+    "pos": [
+     3.2,
+     2.425,
+     -1.7
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.5708,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.5708,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Varanda",
+  "circuito": "parede",
+  "tipo": "AREA",
+  "pos": [
+   3.44,
+   2.516,
+   -1.075
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 18.8,
+  "membros": [
+   "Luz Varanda - parede fita"
+  ],
+  "membros_pos": [
+   [
+    3.44,
+    2.516,
+    -1.075
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Varanda - parede fita",
+    "n": 1,
+    "w": 18.8,
+    "pos": [
+     3.44,
+     2.516,
+     -1.075
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 1.88,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 1.88,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "geral",
+  "tipo": "SPOT",
+  "pos": [
+   -2.5467,
+   2.428,
+   -0.7
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 900.0,
+  "membros": [
+   "Luz Suite - geral 1",
+   "Luz Suite - geral 2",
+   "Luz Suite - geral 3"
+  ],
+  "membros_pos": [
+   [
+    -2.59,
+    2.428,
+    -2.2
+   ],
+   [
+    -2.3,
+    2.428,
+    -1.0
+   ],
+   [
+    -2.75,
+    2.428,
+    1.1
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - geral 1",
+    "n": 1,
+    "w": 300.0,
+    "pos": [
+     -2.59,
+     2.428,
+     -2.2
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.3963,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Suite - geral 2",
+    "n": 2,
+    "w": 300.0,
+    "pos": [
+     -2.3,
+     2.428,
+     -1.0
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.3963,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Suite - geral 3",
+    "n": 3,
+    "w": 300.0,
+    "pos": [
+     -2.75,
+     2.428,
+     1.1
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.3963,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.3963,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "leitor porta",
+  "tipo": "SPOT",
+  "pos": [
+   -4.25,
+   1.3,
+   -0.94
+  ],
+  "dir": [
+   0.6893,
+   -0.6565,
+   -0.3064
+  ],
+  "w": 110.0,
+  "membros": [
+   "Luz Suite - leitor porta facho"
+  ],
+  "membros_pos": [
+   [
+    -4.25,
+    1.3,
+    -0.94
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - leitor porta facho",
+    "n": 1,
+    "w": 110.0,
+    "pos": [
+     -4.25,
+     1.3,
+     -0.94
+    ],
+    "dir": [
+     0.6893,
+     -0.6565,
+     -0.3064
+    ],
+    "abertura": 0.8727,
+    "suave": 0.7
+   }
+  ],
+  "abertura": 0.8727,
+  "suave": 0.7
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "leitor janela",
+  "tipo": "SPOT",
+  "pos": [
+   -4.25,
+   1.3,
+   -2.18
+  ],
+  "dir": [
+   0.6893,
+   -0.6565,
+   0.3064
+  ],
+  "w": 110.0,
+  "membros": [
+   "Luz Suite - leitor janela facho"
+  ],
+  "membros_pos": [
+   [
+    -4.25,
+    1.3,
+    -2.18
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - leitor janela facho",
+    "n": 1,
+    "w": 110.0,
+    "pos": [
+     -4.25,
+     1.3,
+     -2.18
+    ],
+    "dir": [
+     0.6893,
+     -0.6565,
+     0.3064
+    ],
+    "abertura": 0.8727,
+    "suave": 0.7
+   }
+  ],
+  "abertura": 0.8727,
+  "suave": 0.7
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "armario",
+  "tipo": "SPOT",
+  "pos": [
+   -2.95,
+   2.428,
+   0.3
+  ],
+  "dir": [
+   -0.4063,
+   -0.8927,
+   0.1951
+  ],
+  "w": 340.0,
+  "membros": [
+   "Luz Suite - armario 1",
+   "Luz Suite - armario 2"
+  ],
+  "membros_pos": [
+   [
+    -3.15,
+    2.428,
+    0.35
+   ],
+   [
+    -2.75,
+    2.428,
+    0.25
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - armario 1",
+    "n": 1,
+    "w": 170.0,
+    "pos": [
+     -3.15,
+     2.428,
+     0.35
+    ],
+    "dir": [
+     -0.4143,
+     -0.9101,
+     -0.0
+    ],
+    "abertura": 1.1345,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Suite - armario 2",
+    "n": 2,
+    "w": 170.0,
+    "pos": [
+     -2.75,
+     2.428,
+     0.25
+    ],
+    "dir": [
+     -0.3827,
+     -0.8408,
+     0.3827
+    ],
+    "abertura": 1.1345,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.1345,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "cabeceira",
+  "tipo": "AREA",
+  "pos": [
+   -4.3454,
+   1.147,
+   -1.77
+  ],
+  "dir": [
+   -0.0995,
+   0.995,
+   0.0
+  ],
+  "w": 15.66,
+  "membros": [
+   "Luz Suite - cabeceira fita"
+  ],
+  "membros_pos": [
+   [
+    -4.3454,
+    1.147,
+    -1.77
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - cabeceira fita",
+    "n": 1,
+    "w": 15.66,
+    "pos": [
+     -4.3454,
+     1.147,
+     -1.77
+    ],
+    "dir": [
+     -0.0995,
+     0.995,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 1.74,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 1.74,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "cortina",
+  "tipo": "AREA",
+  "pos": [
+   -3.19,
+   2.4211,
+   -2.663
+  ],
+  "dir": [
+   0.0,
+   -0.9701,
+   -0.2425
+  ],
+  "w": 21.06,
+  "membros": [
+   "Luz Suite - cortina fita"
+  ],
+  "membros_pos": [
+   [
+    -3.19,
+    2.4211,
+    -2.663
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - cortina fita",
+    "n": 1,
+    "w": 21.06,
+    "pos": [
+     -3.19,
+     2.4211,
+     -2.663
+    ],
+    "dir": [
+     -0.0,
+     -0.9701,
+     -0.2425
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 2.34,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 2.34,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "vitrine",
+  "tipo": "AREA",
+  "pos": [
+   -3.8086,
+   1.6353,
+   0.4474
+  ],
+  "dir": [
+   -0.2934,
+   -0.9509,
+   0.0985
+  ],
+  "w": 71.624,
+  "membros": [
+   "Luz Suite - vitrine fita 1",
+   "Luz Suite - vitrine fita 2",
+   "Luz Suite - vitrine fita 3",
+   "Luz Suite - vitrine fita 4",
+   "Luz Suite - vitrine fita 5",
+   "Luz Suite - vitrine fita 6",
+   "Luz Suite - vitrine fita 7",
+   "Luz Suite - vitrine fita 8",
+   "Luz Suite - vitrine fita 9",
+   "Luz Suite - vitrine fita 10",
+   "Luz Suite - vitrine fita 11",
+   "Luz Suite - vitrine fita 12"
+  ],
+  "membros_pos": [
+   [
+    -3.8813,
+    2.4142,
+    0.3875
+   ],
+   [
+    -3.8813,
+    1.8352,
+    0.3875
+   ],
+   [
+    -3.8813,
+    1.4852,
+    0.3875
+   ],
+   [
+    -3.8813,
+    1.1352,
+    0.3875
+   ],
+   [
+    -3.8813,
+    0.7852,
+    0.3875
+   ],
+   [
+    -3.8813,
+    0.4352,
+    0.3875
+   ],
+   [
+    -3.8813,
+    2.4142,
+    -0.0425
+   ],
+   [
+    -3.8813,
+    2.0752,
+    -0.0425
+   ],
+   [
+    -3.8813,
+    1.0952,
+    -0.0425
+   ],
+   [
+    -3.7059,
+    2.4142,
+    0.7959
+   ],
+   [
+    -3.7059,
+    2.0352,
+    0.7959
+   ],
+   [
+    -3.7059,
+    1.0352,
+    0.7959
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - vitrine fita 1",
+    "n": 1,
+    "w": 3.95,
+    "pos": [
+     -3.8813,
+     2.4142,
+     0.3875
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.395,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 2",
+    "n": 2,
+    "w": 3.95,
+    "pos": [
+     -3.8813,
+     1.8352,
+     0.3875
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.395,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 3",
+    "n": 3,
+    "w": 3.95,
+    "pos": [
+     -3.8813,
+     1.4852,
+     0.3875
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.395,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 4",
+    "n": 4,
+    "w": 3.95,
+    "pos": [
+     -3.8813,
+     1.1352,
+     0.3875
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.395,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 5",
+    "n": 5,
+    "w": 3.95,
+    "pos": [
+     -3.8813,
+     0.7852,
+     0.3875
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.395,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 6",
+    "n": 6,
+    "w": 3.95,
+    "pos": [
+     -3.8813,
+     0.4352,
+     0.3875
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.395,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 7",
+    "n": 7,
+    "w": 4.05,
+    "pos": [
+     -3.8813,
+     2.4142,
+     -0.0425
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.405,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 8",
+    "n": 8,
+    "w": 10.125,
+    "pos": [
+     -3.8813,
+     2.0752,
+     -0.0425
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.405,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 9",
+    "n": 9,
+    "w": 4.05,
+    "pos": [
+     -3.8813,
+     1.0952,
+     -0.0425
+    ],
+    "dir": [
+     -0.3304,
+     -0.9439,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.405,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 10",
+    "n": 10,
+    "w": 4.95,
+    "pos": [
+     -3.7059,
+     2.4142,
+     0.7959
+    ],
+    "dir": [
+     -0.2357,
+     -0.9428,
+     0.2357
+    ],
+    "eixo": [
+     -0.7071,
+     0.0,
+     -0.7071
+    ],
+    "largura": 0.495,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 11",
+    "n": 11,
+    "w": 12.374,
+    "pos": [
+     -3.7059,
+     2.0352,
+     0.7959
+    ],
+    "dir": [
+     -0.2357,
+     -0.9428,
+     0.2357
+    ],
+    "eixo": [
+     -0.7071,
+     0.0,
+     -0.7071
+    ],
+    "largura": 0.495,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - vitrine fita 12",
+    "n": 12,
+    "w": 12.374,
+    "pos": [
+     -3.7059,
+     1.0352,
+     0.7959
+    ],
+    "dir": [
+     -0.2357,
+     -0.9428,
+     0.2357
+    ],
+    "eixo": [
+     -0.7071,
+     0.0,
+     -0.7071
+    ],
+    "largura": 0.495,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 3.0,
+  "altura": 0.04,
+  "n_fitas": 12
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "penteadeira",
+  "tipo": "AREA",
+  "pos": [
+   -4.33,
+   1.14,
+   -0.568
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "w": 12.0,
+  "membros": [
+   "Luz Suite - penteadeira luz"
+  ],
+  "membros_pos": [
+   [
+    -4.33,
+    1.14,
+    -0.568
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - penteadeira luz",
+    "n": 1,
+    "w": 12.0,
+    "pos": [
+     -4.33,
+     1.14,
+     -0.568
+    ],
+    "dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     1.0
+    ],
+    "largura": 0.49,
+    "altura": 0.25
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "largura": 0.49,
+  "altura": 0.25,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "pendentes",
+  "tipo": "POINT",
+  "pos": [
+   -4.23,
+   1.12,
+   -2.46
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 18.0,
+  "membros": [
+   "Luz Suite - pendente 1"
+  ],
+  "membros_pos": [
+   [
+    -4.23,
+    1.12,
+    -2.46
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - pendente 1",
+    "n": 1,
+    "w": 18.0,
+    "pos": [
+     -4.23,
+     1.12,
+     -2.46
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "balizador",
+  "tipo": "AREA",
+  "pos": [
+   -3.4209,
+   0.3156,
+   -1.7959
+  ],
+  "dir": [
+   -0.142,
+   -0.9899,
+   0.0
+  ],
+  "w": 2.32,
+  "membros": [
+   "Luz Suite - balizador led",
+   "Luz Suite - balizador criado"
+  ],
+  "membros_pos": [
+   [
+    -1.9118,
+    0.2814,
+    -0.32
+   ],
+   [
+    -4.1,
+    0.331,
+    -2.46
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - balizador led",
+    "n": 1,
+    "w": 0.72,
+    "pos": [
+     -1.9118,
+     0.2814,
+     -0.32
+    ],
+    "dir": [
+     -0.4472,
+     -0.8944,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.1,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Suite - balizador criado",
+    "n": 2,
+    "w": 1.6,
+    "pos": [
+     -4.1,
+     0.331,
+     -2.46
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.32,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 0.38,
+  "altura": 0.04,
+  "n_fitas": 2
+ },
+ {
+  "comodo": "Suite",
+  "circuito": "espelho",
+  "tipo": "AREA",
+  "pos": [
+   -2.225,
+   1.05,
+   1.095
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "w": 25.0,
+  "membros": [
+   "Luz Suite - espelho capsula halo"
+  ],
+  "membros_pos": [
+   [
+    -2.225,
+    1.05,
+    1.095
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Suite - espelho capsula halo",
+    "n": 1,
+    "w": 25.0,
+    "pos": [
+     -2.225,
+     1.05,
+     1.095
+    ],
+    "dir": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.6,
+    "altura": 1.6
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 0.6,
+  "altura": 1.6,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Banho social",
+  "circuito": "geral",
+  "tipo": "SPOT",
+  "pos": [
+   -1.3,
+   2.248,
+   1.4
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 150.0,
+  "membros": [
+   "Luz Banho social - geral 1"
+  ],
+  "membros_pos": [
+   [
+    -1.3,
+    2.248,
+    1.4
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho social - geral 1",
+    "n": 1,
+    "w": 150.0,
+    "pos": [
+     -1.3,
+     2.248,
+     1.4
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.7453,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.7453,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Banho social",
+  "circuito": "box",
+  "tipo": "SPOT",
+  "pos": [
+   -1.2,
+   2.248,
+   2.2
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 300.0,
+  "membros": [
+   "Luz Banho social - box 1"
+  ],
+  "membros_pos": [
+   [
+    -1.2,
+    2.248,
+    2.2
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho social - box 1",
+    "n": 1,
+    "w": 300.0,
+    "pos": [
+     -1.2,
+     2.248,
+     2.2
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 0.7854,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 0.7854,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Banho social",
+  "circuito": "espelho",
+  "tipo": "AREA",
+  "pos": [
+   -1.995,
+   1.515,
+   1.17
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "w": 20.0,
+  "membros": [
+   "Luz Banho social - espelho luz"
+  ],
+  "membros_pos": [
+   [
+    -1.995,
+    1.515,
+    1.17
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho social - espelho luz",
+    "n": 1,
+    "w": 20.0,
+    "pos": [
+     -1.995,
+     1.515,
+     1.17
+    ],
+    "dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     1.0
+    ],
+    "largura": 0.52,
+    "altura": 0.74
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "largura": 0.52,
+  "altura": 0.74,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Banho social",
+  "circuito": "parede",
+  "tipo": "AREA",
+  "pos": [
+   -1.2,
+   2.254,
+   2.8
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 8.88,
+  "membros": [
+   "Luz Banho social - parede fita"
+  ],
+  "membros_pos": [
+   [
+    -1.2,
+    2.254,
+    2.8
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho social - parede fita",
+    "n": 1,
+    "w": 8.88,
+    "pos": [
+     -1.2,
+     2.254,
+     2.8
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 0.74,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 0.74,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Banho social",
+  "circuito": "piso",
+  "tipo": "AREA",
+  "pos": [
+   -1.86,
+   0.271,
+   1.15
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 4.32,
+  "membros": [
+   "Luz Banho social - piso fita"
+  ],
+  "membros_pos": [
+   [
+    -1.86,
+    0.271,
+    1.15
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho social - piso fita",
+    "n": 1,
+    "w": 4.32,
+    "pos": [
+     -1.86,
+     0.271,
+     1.15
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.54,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 0.54,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Banho social",
+  "circuito": "topo",
+  "tipo": "AREA",
+  "pos": [
+   -1.9731,
+   1.9695,
+   1.17
+  ],
+  "dir": [
+   0.4819,
+   -0.8762,
+   -0.0
+  ],
+  "w": 10.56,
+  "membros": [
+   "Luz Banho social - topo fita"
+  ],
+  "membros_pos": [
+   [
+    -1.9731,
+    1.9695,
+    1.17
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho social - topo fita",
+    "n": 1,
+    "w": 10.56,
+    "pos": [
+     -1.9731,
+     1.9695,
+     1.17
+    ],
+    "dir": [
+     0.4819,
+     -0.8762,
+     -0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 0.48,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 0.48,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Banho suite",
+  "circuito": "geral",
+  "tipo": "SPOT",
+  "pos": [
+   -2.9,
+   2.248,
+   2.2
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 150.0,
+  "membros": [
+   "Luz Banho suite - geral 1"
+  ],
+  "membros_pos": [
+   [
+    -2.9,
+    2.248,
+    2.2
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho suite - geral 1",
+    "n": 1,
+    "w": 150.0,
+    "pos": [
+     -2.9,
+     2.248,
+     2.2
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 1.7453,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 1.7453,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Banho suite",
+  "circuito": "box",
+  "tipo": "SPOT",
+  "pos": [
+   -4.02,
+   2.248,
+   2.2
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 300.0,
+  "membros": [
+   "Luz Banho suite - box 1"
+  ],
+  "membros_pos": [
+   [
+    -4.02,
+    2.248,
+    2.2
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho suite - box 1",
+    "n": 1,
+    "w": 300.0,
+    "pos": [
+     -4.02,
+     2.248,
+     2.2
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "abertura": 0.7854,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 0.7854,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Banho suite",
+  "circuito": "espelho",
+  "tipo": "AREA",
+  "pos": [
+   -2.55,
+   1.52,
+   2.795
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "w": 20.0,
+  "membros": [
+   "Luz Banho suite - espelho luz"
+  ],
+  "membros_pos": [
+   [
+    -2.55,
+    1.52,
+    2.795
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho suite - espelho luz",
+    "n": 1,
+    "w": 20.0,
+    "pos": [
+     -2.55,
+     1.52,
+     2.795
+    ],
+    "dir": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 0.54,
+    "altura": 0.74
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 0.54,
+  "altura": 0.74,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Banho suite",
+  "circuito": "parede",
+  "tipo": "AREA",
+  "pos": [
+   -4.35,
+   2.254,
+   2.245
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 13.56,
+  "membros": [
+   "Luz Banho suite - parede fita"
+  ],
+  "membros_pos": [
+   [
+    -4.35,
+    2.254,
+    2.245
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho suite - parede fita",
+    "n": 1,
+    "w": 13.56,
+    "pos": [
+     -4.35,
+     2.254,
+     2.245
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 1.13,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 1.13,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Banho suite",
+  "circuito": "piso",
+  "tipo": "AREA",
+  "pos": [
+   -2.53,
+   0.271,
+   2.62
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 4.64,
+  "membros": [
+   "Luz Banho suite - piso fita"
+  ],
+  "membros_pos": [
+   [
+    -2.53,
+    0.271,
+    2.62
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho suite - piso fita",
+    "n": 1,
+    "w": 4.64,
+    "pos": [
+     -2.53,
+     0.271,
+     2.62
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 0.58,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 0.58,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Banho suite",
+  "circuito": "topo",
+  "tipo": "AREA",
+  "pos": [
+   -2.55,
+   1.9695,
+   2.7731
+  ],
+  "dir": [
+   0.0,
+   -0.8762,
+   -0.4819
+  ],
+  "w": 10.56,
+  "membros": [
+   "Luz Banho suite - topo fita"
+  ],
+  "membros_pos": [
+   [
+    -2.55,
+    1.9695,
+    2.7731
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Banho suite - topo fita",
+    "n": 1,
+    "w": 10.56,
+    "pos": [
+     -2.55,
+     1.9695,
+     2.7731
+    ],
+    "dir": [
+     -0.0,
+     -0.8762,
+     -0.4819
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 0.48,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 0.48,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Quarto",
+  "circuito": "prateleiras",
+  "tipo": "AREA",
+  "pos": [
+   0.55,
+   1.3366,
+   -0.7729
+  ],
+  "dir": [
+   0.0,
+   -0.8575,
+   0.5145
+  ],
+  "w": 15.84,
+  "membros": [
+   "Luz Quarto - prateleiras fita 1.76",
+   "Luz Quarto - prateleiras fita 1.33",
+   "Luz Quarto - prateleiras fita 0.93"
+  ],
+  "membros_pos": [
+   [
+    0.55,
+    1.7566,
+    -0.7729
+   ],
+   [
+    0.55,
+    1.3316,
+    -0.7729
+   ],
+   [
+    0.55,
+    0.9216,
+    -0.7729
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Quarto - prateleiras fita 1.76",
+    "n": 1,
+    "w": 5.28,
+    "pos": [
+     0.55,
+     1.7566,
+     -0.7729
+    ],
+    "dir": [
+     -0.0,
+     -0.8575,
+     0.5145
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 1.32,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Quarto - prateleiras fita 1.33",
+    "n": 2,
+    "w": 5.28,
+    "pos": [
+     0.55,
+     1.3316,
+     -0.7729
+    ],
+    "dir": [
+     -0.0,
+     -0.8575,
+     0.5145
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 1.32,
+    "altura": 0.04
+   },
+   {
+    "nome": "Luz Quarto - prateleiras fita 0.93",
+    "n": 3,
+    "w": 5.28,
+    "pos": [
+     0.55,
+     0.9216,
+     -0.7729
+    ],
+    "dir": [
+     -0.0,
+     -0.8575,
+     0.5145
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 1.32,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 3.0,
+  "altura": 0.04,
+  "n_fitas": 3
+ },
+ {
+  "comodo": "Quarto",
+  "circuito": "mesa",
+  "tipo": "AREA",
+  "pos": [
+   -1.7156,
+   0.784,
+   -1.95
+  ],
+  "dir": [
+   -0.1483,
+   0.9889,
+   -0.0
+  ],
+  "w": 6.0,
+  "membros": [
+   "Luz Quarto - mesa fita"
+  ],
+  "membros_pos": [
+   [
+    -1.7156,
+    0.784,
+    -1.95
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Quarto - mesa fita",
+    "n": 1,
+    "w": 6.0,
+    "pos": [
+     -1.7156,
+     0.784,
+     -1.95
+    ],
+    "dir": [
+     -0.1483,
+     0.9889,
+     -0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     1.0
+    ],
+    "largura": 1.0,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "largura": 1.0,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Quarto",
+  "circuito": "balizador",
+  "tipo": "AREA",
+  "pos": [
+   -0.36,
+   0.2814,
+   -0.3628
+  ],
+  "dir": [
+   0.0,
+   -0.8944,
+   -0.4472
+  ],
+  "w": 2.1,
+  "membros": [
+   "Luz Quarto - balizador led"
+  ],
+  "membros_pos": [
+   [
+    -0.36,
+    0.2814,
+    -0.3628
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Quarto - balizador led",
+    "n": 1,
+    "w": 2.1,
+    "pos": [
+     -0.36,
+     0.2814,
+     -0.3628
+    ],
+    "dir": [
+     -0.0,
+     -0.8944,
+     -0.4472
+    ],
+    "eixo": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "largura": 0.1,
+    "altura": 0.04
+   }
+  ],
+  "eixo": [
+   1.0,
+   0.0,
+   -0.0
+  ],
+  "largura": 0.2,
+  "altura": 0.04,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Quarto",
+  "circuito": "quadros",
+  "tipo": "SPOT",
+  "pos": [
+   0.25,
+   2.428,
+   -1.89
+  ],
+  "dir": [
+   0.7107,
+   -0.7035,
+   0.0
+  ],
+  "w": 280.0,
+  "membros": [
+   "Luz Quarto - quadros 1",
+   "Luz Quarto - quadros 2"
+  ],
+  "membros_pos": [
+   [
+    0.25,
+    2.428,
+    -1.58
+   ],
+   [
+    0.25,
+    2.428,
+    -2.2
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Quarto - quadros 1",
+    "n": 1,
+    "w": 140.0,
+    "pos": [
+     0.25,
+     2.428,
+     -1.58
+    ],
+    "dir": [
+     0.7107,
+     -0.7035,
+     0.0
+    ],
+    "abertura": 0.5934,
+    "suave": 0.85
+   },
+   {
+    "nome": "Luz Quarto - quadros 2",
+    "n": 2,
+    "w": 140.0,
+    "pos": [
+     0.25,
+     2.428,
+     -2.2
+    ],
+    "dir": [
+     0.7107,
+     -0.7035,
+     0.0
+    ],
+    "abertura": 0.6981,
+    "suave": 0.85
+   }
+  ],
+  "abertura": 0.6981,
+  "suave": 0.85
+ },
+ {
+  "comodo": "Quarto",
+  "circuito": "linha",
+  "tipo": "AREA",
+  "pos": [
+   -1.225,
+   2.404,
+   -2.17
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "w": 60.42,
+  "membros": [
+   "Luz Quarto - linha fita"
+  ],
+  "membros_pos": [
+   [
+    -1.225,
+    2.404,
+    -2.17
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Quarto - linha fita",
+    "n": 1,
+    "w": 60.42,
+    "pos": [
+     -1.225,
+     2.404,
+     -2.17
+    ],
+    "dir": [
+     -0.0,
+     -1.0,
+     0.0
+    ],
+    "eixo": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "largura": 1.06,
+    "altura": 0.05
+   }
+  ],
+  "eixo": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "largura": 1.06,
+  "altura": 0.05,
+  "n_fitas": 1
+ },
+ {
+  "comodo": "Quarto",
+  "circuito": "braco",
+  "tipo": "SPOT",
+  "pos": [
+   -1.42,
+   1.38,
+   -1.3
+  ],
+  "dir": [
+   0.4732,
+   -0.793,
+   -0.3837
+  ],
+  "w": 60.0,
+  "membros": [
+   "Luz Quarto - braco leitor"
+  ],
+  "membros_pos": [
+   [
+    -1.42,
+    1.38,
+    -1.3
+   ]
+  ],
+  "individuais": [
+   {
+    "nome": "Luz Quarto - braco leitor",
+    "n": 1,
+    "w": 60.0,
+    "pos": [
+     -1.42,
+     1.38,
+     -1.3
+    ],
+    "dir": [
+     0.4732,
+     -0.793,
+     -0.3837
+    ],
+    "abertura": 1.7453,
+    "suave": 0.7
+   }
+  ],
+  "abertura": 1.7453,
+  "suave": 0.7
+ }
+]

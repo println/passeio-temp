@@ -4467,7 +4467,7 @@ float oclusaoDe(vec3 n, vec3 r) {
   radiance += gradeIrr(vMundo, Nm, Rm) * RECIPROCAL_PI; // sem cubo (prova), o brilho indireto sai da grade
   #endif
 }
-`;function s8(e,t,n={}){let r=new pf({side:2,dithering:!0,...e}),i=[n.liso?`liso`:``,n.tecido===void 0?``:`tecido`+(r.transparent?`ralo`:``),n.prova?`prova`:``].join();return r.customProgramCacheKey=()=>i,r.onBeforeCompile=e=>{Object.assign(e.uniforms,t,{uTrans:{value:n.tecido??0}});let i=e.vertexShader,a=e.fragmentShader;i=n8(i,`#include <common>`,`#include <common>
+`;function s8(e,t,n={}){let r=new pf({side:2,dithering:!0,...e}),i=[n.liso?`liso`:``,n.tecido===void 0?``:`tecido`+(r.transparent?`ralo`:``),n.prova?`prova`:``,n.f0?`f0`+n.f0:``].join();return r.customProgramCacheKey=()=>i,r.onBeforeCompile=e=>{Object.assign(e.uniforms,t,{uTrans:{value:n.tecido??0}});let i=e.vertexShader,a=e.fragmentShader;i=n8(i,`#include <common>`,`#include <common>
       varying vec3 vMundo;
       ${n.liso?`attribute vec2 _pbr; attribute float _circuito; uniform vec3 uLed[${n.led}]; varying vec2 vPbr; varying vec3 vLed;`:``}`),i=n8(i,`#include <worldpos_vertex>`,`#include <worldpos_vertex>
       vMundo = (modelMatrix * vec4(transformed, 1.0)).xyz;
@@ -4480,5 +4480,6 @@ float oclusaoDe(vec3 n, vec3 r) {
       ${_b}
       ${e8}
       ${t8}`),n.liso&&(a=n8(a,`#include <roughnessmap_fragment>`,`float roughnessFactor = vPbr.x;`),a=n8(a,`#include <metalnessmap_fragment>`,`float metalnessFactor = vPbr.y;`),a=n8(a,`#include <emissivemap_fragment>`,`totalEmissiveRadiance = vLed;`)),n.prova&&(a=n8(a,`#include <lights_physical_fragment>`,`#include <lights_physical_fragment>
-        material.specularColorBlended = vec3(0.0); material.specularColor = vec3(0.0); material.specularF90 = 0.0;`)),r.envMap&&(a=n8(a,`#include <envmap_physical_pars_fragment>`,i8+r8)),a=n8(a,`#include <lights_fragment_begin>`,`#include <lights_fragment_begin>
+        material.specularColorBlended = vec3(0.0); material.specularColor = vec3(0.0); material.specularF90 = 0.0;`)),n.f0&&(a=n8(a,`#include <lights_physical_fragment>`,`#include <lights_physical_fragment>
+        material.specularColorBlended = material.specularColor = vec3(${n.f0.toFixed(3)});`)),r.envMap&&(a=n8(a,`#include <envmap_physical_pars_fragment>`,i8+r8)),a=n8(a,`#include <lights_fragment_begin>`,`#include <lights_fragment_begin>
 `+a8),a=n8(a,`#include <lights_fragment_maps>`,o8),n.prova&&(a=n8(a,`#include <opaque_fragment>`,`gl_FragColor = vec4(reflectedLight.directDiffuse, 1.0);`)),e.vertexShader=i,e.fragmentShader=a},r}export{mf as $,rg as A,cf as At,od as B,no as C,df as Ct,f as D,ph as Dt,lo as E,mo as Et,ip as F,an as Ft,N as G,o as H,T as I,nn as It,ms as J,um as K,E as L,iu as M,U as Mt,as as N,tn as Nt,hr as O,en as Ot,cs as P,rm as Pt,nc as Q,td as R,ul as S,ai as St,pm as T,cl as Tt,c as U,ad as V,s as W,X,it as Y,mc as Z,is as _,_ as _t,hb as a,_p as at,G as b,e as bt,lb as c,dh as ct,ob as d,hh as dt,pf as et,im as f,fd as ft,oo as g,tm as gt,ef as h,at as ht,s8 as i,i as it,ml as j,H as jt,p as k,gm as kt,s1 as l,fs as lt,na as m,gg as mt,_b as n,r as nt,pb as o,mr as ot,ll as p,sd as pt,tg as q,e8 as r,a as rt,ub as s,gh as st,t8 as t,n as tt,g_ as u,tf as ut,t as v,e_ as vt,eg as w,pl as wt,og as x,M as xt,Z as y,b as yt,du as z};

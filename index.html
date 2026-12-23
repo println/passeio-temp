@@ -5,23 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Passeio pelo apartamento</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-DWZXCbPE.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DmVWw9-Z.css">
+  <script type="module" crossorigin src="./assets/index-CNOm1oRn.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-WtuF70Uk.css">
 </head>
-<body>
+<body class="carregando">
+  <h1 id="titulo">Passeio pelo apartamento</h1>
   <div id="aviso" role="status">Carregando…</div>
   <div id="fps"></div>
   <section id="manual" aria-labelledby="manual-titulo">
     <h2 id="manual-titulo">Como passear</h2>
     <dl>
-      <dt class="teclas"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Andar. As setas também servem.</dd>
-      <dt>Arrastar</dt><dd>Olhar em volta: segure o botão do mouse e mova.</dd>
-      <dt>Clicar</dt><dd>Abrir e fechar portas, janelas, cortinas e boxes. Chegue perto.</dd>
-      <dt>Xbox</dt><dd>Com controle: a alavanca esquerda anda, a direita olha, e A abre o que estiver no ponto do meio.</dd>
-      <dt>Luz</dt><dd>Botão no alto: cenários, hora do dia e cortinas.</dd>
+      <dt class="teclas"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd><b>Andar</b>As setas também servem.</dd>
+      <dt><svg viewBox="0 0 24 24" role="img" aria-label="Arrastar"><rect x="7.5" y="4" width="9" height="16" rx="4.5"/><path d="M12 7.5v3M4.5 9.5 2 12l2.5 2.5M19.5 9.5 22 12l-2.5 2.5"/></svg></dt><dd><b>Olhar em volta</b>Segure o botão do mouse e arraste.</dd>
+      <dt><svg viewBox="0 0 24 24" role="img" aria-label="Clicar"><path class="cheio" d="M12 4v7H7.5V8.5A4.5 4.5 0 0 1 12 4Z"/><rect x="7.5" y="4" width="9" height="16" rx="4.5"/><path d="M7.5 11h9M12 4v7"/></svg></dt><dd><b>Abrir e fechar</b>Chegue perto e clique em portas, janelas, cortinas e boxes.</dd>
+      <dt>Xbox</dt><dd><b>Com controle</b>A alavanca esquerda anda, a direita olha, e A abre o que estiver no ponto do meio.</dd>
+      <dt>Luz</dt><dd><b>Mudar a luz</b>O botão no alto tem cenários, hora do dia, cortinas e qualidade.</dd>
     </dl>
+    <p>Comece a andar para fechar este aviso.</p>
   </section>
   <progress id="barra" max="1" value="0" aria-label="Carregando a casa"></progress>
-  <script>if (new URLSearchParams(location.search).has('regua')) document.body.className = 'regua';</script>
+  <script>if (new URLSearchParams(location.search).has('regua')) document.body.classList.add('regua');</script>
 </body>
 </html>

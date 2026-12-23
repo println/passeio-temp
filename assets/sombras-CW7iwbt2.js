@@ -4228,7 +4228,7 @@ void main() {
       vec3 s = clamp( ( log2( max( color * toneMappingExposure, 1e-10 ) ) - (${cb}.0) ) / 20.0, 0.0, 1.0 );
       vec3 v = texture( uLut, s * ${47/sb} + ${.5/sb} ).rgb;
       return mix( v / 12.92, pow( ( v + 0.055 ) / 1.055, vec3( 2.4 ) ), step( 0.04045, v ) );
-    }`),e.toneMapping=5}var db=.8,fb=.004;function pb(e){let t=e.lampadas.map((e,t)=>{let n=e.tipo===`POINT`?0:e.tipo===`SPOT`?1:e.comp>.3&&e.comp>4*e.larg?3:2,r=new U(...e.dir).normalize(),i=Math.abs(r.y)>.99?new U(1,0,0):new U(0,1,0),a=new U().crossVectors(r,i).normalize(),o=new U().crossVectors(a,r),s=n===1?Math.min(e.ang,160*Math.PI/180):150*Math.PI/180;return{...e,i:t,t:n,dir:r,direita:a,acima:o,tanMeio:Math.tan(s/2),sombra:n>0,atual:[0,0,0],de:[0,0,0],para:[0,0,0]}}),n=0;for(let e of t)e.quadro=e.sombra?n++:-1;if(n>81)throw Error(`atlas só tem 81 quadros, pediram ${n}`);let r=e.emissores.map(e=>({...e,atual:[0,0,0],de:[0,0,0],para:[0,0,0]})),i={};for(let t of e.zonas)i[t]={uL:{value:new Float32Array(768)},uN:{value:0},indices:e.porZona[t]};let a={value:new Float32Array(Math.max(1,r.length)*3)},o={props:{},janela:1,cortinas:0,t:1},s=e=>{for(let[t,n]of Object.entries(e))n!==null&&(t===`Janela`?o.janela=n:t===`Cortinas`?o.cortinas=n:o.props[t]=n)},c=[];function l(){for(let e of t){let[t,n,r,i]=e.estados[e.prop?o.props[e.prop]:0],a=t/(e.t<=1?4*Math.PI:Math.PI);e.de=e.atual.slice(),e.para=[n*a,r*a,i*a]}for(let e of r)e.de=e.atual.slice(),e.para=e.estados[e.prop?o.props[e.prop]:0]}function u(){for(let[e,n]of Object.entries(i)){let r=n.uL.value,i=0;for(let a of n.indices){let n=t[a],o=n.atual,s=Math.max(...o);if(s<=1e-4||!d.alcanca(n.zona,e))continue;let c=n.t===3?n.comp/2:0,l=Math.sqrt(s/fb)+c,u=n.t===1?Math.cos(n.ang/2):-2,f=n.t===1?[Math.max((1-u)*n.blend,1e-4),Math.max(n.raio**2,1e-4),0,0]:n.t===0?[1,Math.max(n.raio**2,1e-4),0,0]:[n.eixo[0]*c,n.eixo[1]*c,n.eixo[2]*c,n.area/Math.PI];r.set([...n.pos,n.t,n.dir.x,n.dir.y,n.dir.z,u,o[0],o[1],o[2],l*l,...f,n.direita.x,n.direita.y,n.direita.z,n.tanMeio,n.acima.x,n.acima.y,n.acima.z,n.quadro<0?-1:n.quadro+(n.nome.includes(`vitrine fita`)?100:0)],i*24),i++}n.uN.value=i}r.forEach((e,t)=>a.value.set(e.atual,t*3))}let d={lamp:t,emis:r,zonas:i,led:a,estado:o,aoMudar:c,alcanca:()=>!0,escrever:u,cenario(t,n,r=!1){s(e.casa.Dia),s(e.casa[t]),n!==void 0&&(o.janela=n),l(),o.t=0,r&&this.passo(db)},ajustar(e){s(e),l(),o.t=0},passo(e){if(o.t>=1)return!1;o.t=Math.min(1,o.t+e/db);let n=o.t;for(let e of[...t,...r])for(let t=0;t<3;t++)e.atual[t]=e.de[t]+(e.para[t]-e.de[t])*n;u();for(let e of c)e();return!0},acesa:e=>Math.max(...e.para,...e.atual)>1e-4};return d}var mb=2048;function hb(e,t,n){let r=n?2048:4096,i=Math.floor(r/9),a=new hd(r,r,d);a.compareFunction=515,a.minFilter=a.magFilter=o;let s=new nn(r,r,{depthTexture:a,format:b,type:l}),c=new hf({side:2}),u=new ai;u.matrixAutoUpdate=!1;let f=[],p=new dh(90,1,.03,12),m=new Set;e.setRenderTarget(s),e.clear(),e.setRenderTarget(null);let h=new hd(mb,mb,d);h.compareFunction=515,h.minFilter=h.magFilter=o;let g=new nn(mb,mb,{depthTexture:h,format:b,type:l}),_=new gh,v=new ai;v.matrixAutoUpdate=!1;let y=[],x={uSolMapa:{value:h},uSolVeu:{value:g.texture},uSolMat:{value:new X},uSolDir:{value:new U(0,1,0)},uSolCor:{value:new U},uCeuE:{value:Array.from({length:6},()=>new U)}},S=!0;e.setRenderTarget(g),e.clear(),e.setRenderTarget(null);function C(){let t=new na;for(let[e,n]of[...f,...y])e.matrix.copy(n.matrixWorld),e.matrixWorld.copy(n.matrixWorld),e.visible=n.visible,t.expandByObject(n);let n=t.getCenter(new U),r=x.uSolDir.value;_.position.copy(n).addScaledVector(r,30),_.up.set(1,0,0),_.lookAt(n),_.updateMatrixWorld();let i=_.matrixWorld.clone().invert(),a=new na;for(let e=0;e<8;e++)a.expandByPoint(new U(e&1?t.max.x:t.min.x,e&2?t.max.y:t.min.y,e&4?t.max.z:t.min.z).applyMatrix4(i));Object.assign(_,{left:a.min.x,right:a.max.x,bottom:a.min.y,top:a.max.y,near:-a.max.z-.1,far:-a.min.z+.1}),_.updateProjectionMatrix(),x.uSolMat.value.set(.5,0,0,.5,0,.5,0,.5,0,0,.5,.5,0,0,0,1).multiply(_.projectionMatrix).multiply(i);let o=e.getRenderTarget(),s=e.autoClear,l=e.getClearColor(new Z),d=e.getClearAlpha();e.autoClear=!1,e.setRenderTarget(g),e.setClearColor(0xffffff,1),e.clear(),c.colorWrite=!1,e.render(u,_),c.colorWrite=!0,e.render(v,_),e.setClearColor(l,d),e.autoClear=s,e.setRenderTarget(o),S=!1}return{uniforms:{uAtlas:{value:a},uAtlasInfo:{value:[9,1/r,i]},...x},sol(e,t){x.uSolDir.value.set(...e).normalize(),x.uSolCor.value.set(...t),S=!0},ceu(e){e.forEach((e,t)=>x.uCeuE.value[t].set(...e))},juntarVeu(e,t){let n=new mc(e.geometry,new nc({color:new Z().setScalar(1-t),side:2,depthTest:!1,depthWrite:!1,blending:5,blendEquation:100,blendSrc:200,blendDst:202}));n.matrixAutoUpdate=!1,v.add(n),y.push([n,e])},lado:r,juntar(e){let t=new mc(e.geometry,c);t.matrixAutoUpdate=!1,u.add(t),f.push([t,e])},sujar(e){if(S=!0,!e)return m.clear();for(let n of e)for(let e of t.zonas[n].indices)m.delete(e)},passo(n=4){S&&f.length&&C();let r=t.lamp.filter(e=>e.sombra&&t.acesa(e)&&!m.has(e.i)),a=r.slice(0,n);if(!a.length)return 0;for(let[e,t]of f)e.matrix.copy(t.matrixWorld),e.matrixWorld.copy(t.matrixWorld),e.visible=t.visible;let o=e.getRenderTarget();for(let t of a){let n=t.quadro%9*i,r=Math.floor(t.quadro/9)*i;s.viewport.set(n,r,i,i),s.scissor.set(n,r,i,i),s.scissorTest=!0,p.fov=2*Math.atan(t.tanMeio)*180/Math.PI,p.updateProjectionMatrix(),p.position.set(...t.pos),p.up.copy(t.acima),p.lookAt(t.pos[0]+t.dir.x,t.pos[1]+t.dir.y,t.pos[2]+t.dir.z),e.setRenderTarget(s),e.render(u,p),m.add(t.i)}return e.setRenderTarget(o),r.length-a.length}}}var gb=`
+    }`),e.toneMapping=5}var db=.8,fb=.004;function pb(e){let t=e.lampadas.map((e,t)=>{let n=e.tipo===`POINT`?0:e.tipo===`SPOT`?1:e.comp>.3&&e.comp>4*e.larg?3:2,r=new U(...e.dir).normalize(),i=Math.abs(r.y)>.99?new U(1,0,0):new U(0,1,0),a=new U().crossVectors(r,i).normalize(),o=new U().crossVectors(a,r),s=n===1?Math.min(e.ang,160*Math.PI/180):150*Math.PI/180;return{...e,i:t,t:n,dir:r,direita:a,acima:o,tanMeio:Math.tan(s/2),sombra:n>0,atual:[0,0,0],de:[0,0,0],para:[0,0,0]}}),n=0;for(let e of t)e.quadro=e.sombra?n++:-1;if(n>81)throw Error(`atlas só tem 81 quadros, pediram ${n}`);let r=e.emissores.map(e=>({...e,atual:[0,0,0],de:[0,0,0],para:[0,0,0]})),i={};for(let t of e.zonas)i[t]={uL:{value:new Float32Array(768)},uN:{value:0},indices:e.porZona[t]};let a={value:new Float32Array(Math.max(1,r.length)*3)},o={props:{},janela:1,cortinas:0,t:1},s=e=>{for(let[t,n]of Object.entries(e))n!==null&&(t===`Janela`?o.janela=n:t===`Cortinas`?o.cortinas=n:o.props[t]=n)},c=[];function l(){for(let e of t){let[t,n,r,i]=e.estados[e.prop?o.props[e.prop]:0],a=t/(e.t<=1?4*Math.PI:Math.PI);e.de=e.atual.slice(),e.para=[n*a,r*a,i*a]}for(let e of r)e.de=e.atual.slice(),e.para=e.estados[e.prop?o.props[e.prop]:0]}function u(){for(let[e,n]of Object.entries(i)){let r=n.uL.value,i=0;for(let a of n.indices){let n=t[a],o=n.atual,s=Math.max(...o);if(s<=1e-4||!d.alcanca(n.zona,e))continue;let c=n.t===3?n.comp/2:0,l=Math.sqrt(s/fb)+c,u=n.t===1?Math.cos(n.ang/2):-2,f=n.t===1?[Math.max((1-u)*n.blend,1e-4),Math.max(n.raio**2,1e-4),0,0]:n.t===0?[1,Math.max(n.raio**2,1e-4),0,0]:[n.eixo[0]*c,n.eixo[1]*c,n.eixo[2]*c,n.area/Math.PI];r.set([...n.pos,n.t,n.dir.x,n.dir.y,n.dir.z,u,o[0],o[1],o[2],l*l,...f,n.direita.x,n.direita.y,n.direita.z,n.tanMeio,n.acima.x,n.acima.y,n.acima.z,n.quadro<0?-1:n.quadro+(n.nome.includes(`vitrine fita`)?100:0)],i*24),i++}n.uN.value=i}r.forEach((e,t)=>a.value.set(e.atual,t*3))}let d={lamp:t,emis:r,zonas:i,led:a,estado:o,aoMudar:c,alcanca:()=>!0,escrever:u,cenario(t,n,r=!1){s(e.casa.Dia),s(e.casa[t]),n!==void 0&&(o.janela=n),l(),o.t=0,r&&this.passo(db)},ajustar(e){s(e),l(),o.t=0},passo(e){if(o.t>=1)return!1;o.t=Math.min(1,o.t+e/db);let n=o.t;for(let e of[...t,...r])for(let t=0;t<3;t++)e.atual[t]=e.de[t]+(e.para[t]-e.de[t])*n;u();for(let e of c)e();return!0},acesa:e=>Math.max(...e.para,...e.atual)>1e-4};return d}var mb=`
 #ifndef NICHO
 #define NICHO
 float nichoDe(vec3 P) {
@@ -4237,7 +4237,8 @@ float nichoDe(vec3 P) {
   return 1.0 - smoothstep(-0.002, 0.002, max(max(d.x, d.y), d.z));
 }
 #endif
-`,_b=`${gb}uniform vec4 uL[192];
+`;function hb(e,t){for(let n of e)n.traverse(e=>{e.material?.defines?.LEVE&&(e.material.defines.LEVE=String(t),e.material.needsUpdate=!0)})}var gb=`${mb}#define ALCANCE 0.05
+uniform vec4 uL[192];
 uniform int uN;
 uniform highp sampler2DShadow uAtlas;
 uniform vec3 uAtlasInfo; // quadros por linha, texel, resolução do quadro
@@ -4279,8 +4280,11 @@ float sombraMapa(int i, vec3 P, vec3 N) {
     vec2 esp = vec2(dot(h, s0.xyz), dot(h, s1.xyz)) / (z * s0.w) * 0.25 * uAtlasInfo.z * uAtlasInfo.y;
     vec2 lo = (canto * uAtlasInfo.z + 1.5) * uAtlasInfo.y, hi = lo + (uAtlasInfo.z - 3.0) * uAtlasInfo.y;
     s = 0.0;
-    for (int k = 0; k < 8; k++) s += texture(uAtlas, vec3(clamp(uv + esp * (float(k) / 3.5 - 1.0), lo, hi), ref));
-    s *= 0.125;
+    int passos = LEVE ? 4 : 8;
+    for (int k = 0; k < passos; k++) s += texture(uAtlas, vec3(clamp(uv + esp * (float(k) * 2.0 / float(passos - 1) - 1.0), lo, hi), ref));
+    s /= float(passos);
+  } else if (LEVE) {
+    s = texture(uAtlas, vec3(uv, ref)); // a placa já mistura 4 texels
   } else {
     s = 0.25 * (texture(uAtlas, vec3(uv + vec2(-t, -t), ref)) + texture(uAtlas, vec3(uv + vec2(t, -t), ref))
                + texture(uAtlas, vec3(uv + vec2(-t, t), ref)) + texture(uAtlas, vec3(uv + vec2(t, t), ref)));
@@ -4300,6 +4304,10 @@ float fitaDe(int i, vec3 P, vec3 N, out vec3 M) {
   M = normalize(q);
   float frente = dot(b.xyz, -q); // constante ao longo da fita (a emissão é perpendicular ao comprimento)
   if (frente <= 0.0) return 0.0;
+  if (LEVE && dot(q, q) > 16.0 * meio * meio) { // de longe a fita é um ponto: a conta exata difere poucos %
+    float d2 = dot(q, q);
+    return max(frente * dot(N, q) / (d2 * d2), 0.0);
+  }
   float al = dot(N, q), be = dot(N, u), t1 = -meio, t2 = meio;
   if (abs(be) > 1e-5) { // só a parte acima do plano da superfície
     float corte = -al / be;
@@ -4311,6 +4319,12 @@ float fitaDe(int i, vec3 P, vec3 N, out vec3 M) {
   float I0 = (s2 / q2 - s1 / q1) / (2.0 * h2) + (atan(s2 / h) - atan(s1 / h)) / (2.0 * h2 * h);
   float I1 = 0.5 / q1 - 0.5 / q2;
   return max(frente * ((al + be * t0) * I0 + be * I1) / (2.0 * meio), 0.0);
+}
+
+// 1 perto da lâmpada, 0 no fim do alcance; no leve ela some a 22% dele (raiz de ALCANCE), sem degrau
+float alcanceDe(int i, vec3 ate) {
+  float k = dot(ate, ate) / uL[i * 6 + 2].w;
+  return LEVE ? 1.0 - smoothstep(ALCANCE * 0.5, ALCANCE, k) : step(k, 1.0);
 }
 
 // cor = irradiância de frente que chega de uma amostra da lâmpada i; L = direção até ela
@@ -4330,7 +4344,7 @@ bool amostraDe(int i, vec3 alvo, vec3 P, out vec3 L, out vec3 cor) {
   cor = c.rgb * ce / (d2 + d.w);
   return true;
 }
-`,e8=`
+`,_b=`
 uniform highp sampler2DShadow uSolMapa;
 uniform sampler2D uSolVeu;
 uniform mat4 uSolMat;
@@ -4352,7 +4366,7 @@ float solDe(vec3 P, vec3 N, bool veu) {
           + texture(uSolMapa, vec3(q.xy + vec2(-t, t), z)) + texture(uSolMapa, vec3(q.xy + vec2(t, t), z));
   return 0.25 * s * (veu ? texture(uSolVeu, q.xy).r : 1.0);
 }
-`,t8=`${gb}uniform highp sampler3D uGrade;
+`,e8=`${mb}uniform highp sampler3D uGrade;
 uniform vec3 uGmin, uGtam, uGn, uGdim;
 uniform float uGz0;
 
@@ -4369,9 +4383,9 @@ vec3 gradeIrr(vec3 P, vec3 N, vec3 dir) {
   vec3 c0 = t0.rgb, c1 = vec3(t0.a, t1.rg), c2 = vec3(t1.ba, t2.r), c3 = t2.gba;
   return max(c0 * 0.886227 + 1.023328 * (c1 * dir.y + c2 * dir.z + c3 * dir.x), vec3(0.0)) * (1.0 - 0.85 * nichoDe(P));
 }
-`;function n8(e,t,n){if(!e.includes(t))throw Error(`shader do three sem "${t}"`);return e.replace(t,n)}for(let[e,t]of[[`lights_physical_pars_fragment`,`void RE_Direct_Physical(`],[`lights_physical_pars_fragment`,`material.diffuseContribution`],[`lights_fragment_begin`,`vec3 radiance`],[`lights_fragment_begin`,`vec3 irradiance`],[`envmap_physical_pars_fragment`,`reflectVec = transformDirectionByInverseViewMatrix( reflectVec, viewMatrix );`],[`envmap_physical_pars_fragment`,`return PI * envMapColor.rgb * envMapIntensity;`]])if(!Q[e].includes(t))throw Error(`three sem "${t}" em ${e}`);var r8=Q.envmap_physical_pars_fragment.replace(`return PI * envMapColor.rgb * envMapIntensity;`,`return vec3( 0.0 );`).replace(`reflectVec = transformDirectionByInverseViewMatrix( reflectVec, viewMatrix );`,`reflectVec = transformDirectionByInverseViewMatrix( reflectVec, viewMatrix );
+`;function t8(e,t,n){if(!e.includes(t))throw Error(`shader do three sem "${t}"`);return e.replace(t,n)}for(let[e,t]of[[`lights_physical_pars_fragment`,`void RE_Direct_Physical(`],[`lights_physical_pars_fragment`,`material.diffuseContribution`],[`lights_fragment_begin`,`vec3 radiance`],[`lights_fragment_begin`,`vec3 irradiance`],[`envmap_physical_pars_fragment`,`reflectVec = transformDirectionByInverseViewMatrix( reflectVec, viewMatrix );`],[`envmap_physical_pars_fragment`,`return PI * envMapColor.rgb * envMapIntensity;`]])if(!Q[e].includes(t))throw Error(`three sem "${t}" em ${e}`);var n8=Q.envmap_physical_pars_fragment.replace(`return PI * envMapColor.rgb * envMapIntensity;`,`return vec3( 0.0 );`).replace(`reflectVec = transformDirectionByInverseViewMatrix( reflectVec, viewMatrix );`,`reflectVec = transformDirectionByInverseViewMatrix( reflectVec, viewMatrix );
 			float oculto = oclusaoDe( normal, reflectVec );
-			reflectVec = naCaixa( reflectVec );`).replace(`return envMapColor.rgb * envMapIntensity;`,`return envMapColor.rgb * envMapIntensity * oculto;`),i8=`
+			reflectVec = naCaixa( reflectVec );`).replace(`return envMapColor.rgb * envMapIntensity;`,`return envMapColor.rgb * envMapIntensity * oculto;`),r8=`
 uniform vec3 uCaixaMin, uCaixaMax, uCentro;
 vec3 naCaixa(vec3 r) {
   vec3 t = max((uCaixaMax - vMundo) / r, (uCaixaMin - vMundo) / r);
@@ -4384,7 +4398,7 @@ float oclusaoDe(vec3 n, vec3 r) {
   float aqui = dot(gradeIrr(vMundo, N, r), peso), centro = dot(gradeIrr(uCentro, vec3(0.0), r), peso);
   return centro > 1e-4 ? min(aqui / centro, 1.0) : 1.0;
 }
-`,a8=`
+`,i8=`
 {
   vec3 Pm = vMundo;
   vec3 Nm = inverseTransformDirection(geometryNormal, viewMatrix);
@@ -4410,7 +4424,8 @@ float oclusaoDe(vec3 n, vec3 r) {
     if (i >= uN) break;
     vec4 a = uL[i * 6];
     vec3 ate = a.xyz - Pm;
-    if (dot(ate, ate) > uL[i * 6 + 2].w) continue;
+    float perto = alcanceDe(i, ate);
+    if (perto <= 0.0) continue;
     float s = -1.0;
     if (a.w > 2.5) {
       vec3 M;
@@ -4421,9 +4436,10 @@ float oclusaoDe(vec3 n, vec3 r) {
       if (Et > 0.0) reflectedLight.directDiffuse += uTrans * Et * sombraDe(i, Pm, -Nm) * uL[i * 6 + 2].rgb * BRDF_Lambert(material.diffuseContribution);
       #endif
       if (E <= 0.0) continue;
-      s = sombraDe(i, Pm, Nm);
+      s = perto * sombraDe(i, Pm, Nm);
       if (s <= 0.0) continue;
       reflectedLight.directDiffuse += E * s * uL[i * 6 + 2].rgb * BRDF_Lambert(material.diffuseContribution);
+      if (LEVE) continue;
       // brilho: o ponto da fita mais próximo do raio refletido
       vec3 Vm = inverseTransformDirection(geometryViewDir, viewMatrix);
       vec3 R = reflect(-Vm, Nm);
@@ -4446,17 +4462,18 @@ float oclusaoDe(vec3 n, vec3 r) {
     #ifndef TECIDO
     if (nl <= 0.0) continue;
     #endif
-    s = sombraDe(i, Pm, Nm);
+    s = perto * sombraDe(i, Pm, Nm);
     if (s <= 0.0) continue;
     #ifdef TECIDO
     if (nl <= 0.0) { reflectedLight.directDiffuse += -nl * uTrans * s * cor * BRDF_Lambert(material.diffuseContribution); continue; }
     #endif
+    if (LEVE) { reflectedLight.directDiffuse += nl * s * cor * BRDF_Lambert(material.diffuseContribution); continue; }
     il.color = cor * s;
     il.direction = normalize((viewMatrix * vec4(L, 0.0)).xyz);
     RE_Direct_Physical(il, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight);
   }
 }
-`,o8=`
+`,a8=`
 #include <lights_fragment_maps>
 {
   vec3 Nm = inverseTransformDirection(geometryNormal, viewMatrix);
@@ -4467,19 +4484,19 @@ float oclusaoDe(vec3 n, vec3 r) {
   radiance += gradeIrr(vMundo, Nm, Rm) * RECIPROCAL_PI; // sem cubo (prova), o brilho indireto sai da grade
   #endif
 }
-`;function s8(e,t,n={}){let r=new pf({side:2,dithering:!0,...e}),i=[n.liso?`liso`:``,n.tecido===void 0?``:`tecido`+(r.transparent?`ralo`:``),n.prova?`prova`:``,n.f0?`f0`+n.f0:``,n.leve?`leve`:``].join();return r.customProgramCacheKey=()=>i,r.onBeforeCompile=e=>{Object.assign(e.uniforms,t,{uTrans:{value:n.tecido??0}});let i=e.vertexShader,a=e.fragmentShader;i=n8(i,`#include <common>`,`#include <common>
+`;function o8(e,t,n={}){let r=new pf({side:2,dithering:!0,...e}),i=[n.liso?`liso`:``,n.tecido===void 0?``:`tecido`+(r.transparent?`ralo`:``),n.prova?`prova`:``,n.f0?`f0`+n.f0:``,n.leve?`leve`:``].join();return r.defines.LEVE=`false`,r.customProgramCacheKey=()=>i,r.onBeforeCompile=e=>{Object.assign(e.uniforms,t,{uTrans:{value:n.tecido??0}});let i=e.vertexShader,a=e.fragmentShader;i=t8(i,`#include <common>`,`#include <common>
       varying vec3 vMundo;
-      ${n.liso?`attribute vec2 _pbr; attribute float _circuito; uniform vec3 uLed[${n.led}]; varying vec2 vPbr; varying vec3 vLed;`:``}`),i=n8(i,`#include <worldpos_vertex>`,`#include <worldpos_vertex>
+      ${n.liso?`attribute vec2 _pbr; attribute float _circuito; uniform vec3 uLed[${n.led}]; varying vec2 vPbr; varying vec3 vLed;`:``}`),i=t8(i,`#include <worldpos_vertex>`,`#include <worldpos_vertex>
       vMundo = (modelMatrix * vec4(transformed, 1.0)).xyz;
-      ${n.liso?`vPbr = _pbr; vLed = _circuito < -0.5 ? vec3(0.0) : uLed[int(_circuito + 0.5)];`:``}`),a=n8(a,`#include <common>`,`#include <common>
+      ${n.liso?`vPbr = _pbr; vLed = _circuito < -0.5 ? vec3(0.0) : uLed[int(_circuito + 0.5)];`:``}`),a=t8(a,`#include <common>`,`#include <common>
       varying vec3 vMundo;
       uniform float uTrans;
       ${n.liso?`varying vec2 vPbr; varying vec3 vLed;`:``}
       ${n.tecido===void 0?``:`#define TECIDO
 #define ATRAS_DO_VOIL `+!r.transparent}
+      ${gb}
       ${_b}
-      ${e8}
-      ${t8}`),n.liso&&(a=n8(a,`#include <roughnessmap_fragment>`,`float roughnessFactor = vPbr.x;`),a=n8(a,`#include <metalnessmap_fragment>`,`float metalnessFactor = vPbr.y;`),a=n8(a,`#include <emissivemap_fragment>`,`totalEmissiveRadiance = vLed;`)),n.prova&&(a=n8(a,`#include <lights_physical_fragment>`,`#include <lights_physical_fragment>
-        material.specularColorBlended = vec3(0.0); material.specularColor = vec3(0.0); material.specularF90 = 0.0;`)),n.f0&&(a=n8(a,`#include <lights_physical_fragment>`,`#include <lights_physical_fragment>
-        material.specularColorBlended = material.specularColor = vec3(${n.f0.toFixed(3)});`)),r.envMap&&(a=n8(a,`#include <envmap_physical_pars_fragment>`,i8+(n.leve?r8.replace(`oclusaoDe( normal, reflectVec )`,`1.0`):r8))),n.leve||(a=n8(a,`#include <lights_fragment_begin>`,`#include <lights_fragment_begin>
-`+a8),a=n8(a,`#include <lights_fragment_maps>`,o8)),n.prova&&(a=n8(a,`#include <opaque_fragment>`,`gl_FragColor = vec4(reflectedLight.directDiffuse, 1.0);`)),e.vertexShader=i,e.fragmentShader=a},r}export{mf as $,rg as A,cf as At,od as B,no as C,df as Ct,f as D,ph as Dt,lo as E,mo as Et,ip as F,an as Ft,N as G,o as H,T as I,nn as It,ms as J,um as K,E as L,iu as M,U as Mt,as as N,tn as Nt,hr as O,en as Ot,cs as P,rm as Pt,nc as Q,td as R,ul as S,ai as St,pm as T,cl as Tt,c as U,ad as V,s as W,X,it as Y,mc as Z,is as _,_ as _t,hb as a,_p as at,G as b,e as bt,lb as c,dh as ct,ob as d,hh as dt,pf as et,im as f,fd as ft,oo as g,tm as gt,ef as h,at as ht,s8 as i,i as it,ml as j,H as jt,p as k,gm as kt,s1 as l,fs as lt,na as m,gg as mt,_b as n,r as nt,pb as o,mr as ot,ll as p,sd as pt,tg as q,e8 as r,a as rt,ub as s,gh as st,t8 as t,n as tt,g_ as u,tf as ut,t as v,e_ as vt,eg as w,pl as wt,og as x,M as xt,Z as y,b as yt,du as z};
+      ${e8}`),n.liso&&(a=t8(a,`#include <roughnessmap_fragment>`,`float roughnessFactor = vPbr.x;`),a=t8(a,`#include <metalnessmap_fragment>`,`float metalnessFactor = vPbr.y;`),a=t8(a,`#include <emissivemap_fragment>`,`totalEmissiveRadiance = vLed;`)),n.prova&&(a=t8(a,`#include <lights_physical_fragment>`,`#include <lights_physical_fragment>
+        material.specularColorBlended = vec3(0.0); material.specularColor = vec3(0.0); material.specularF90 = 0.0;`)),n.f0&&(a=t8(a,`#include <lights_physical_fragment>`,`#include <lights_physical_fragment>
+        material.specularColorBlended = material.specularColor = vec3(${n.f0.toFixed(3)});`)),r.envMap&&(a=t8(a,`#include <envmap_physical_pars_fragment>`,r8+(n.leve?n8.replace(`oclusaoDe( normal, reflectVec )`,`1.0`):n8))),n.leve||(a=t8(a,`#include <lights_fragment_begin>`,`#include <lights_fragment_begin>
+`+i8),a=t8(a,`#include <lights_fragment_maps>`,a8)),n.prova&&(a=t8(a,`#include <opaque_fragment>`,`gl_FragColor = vec4(reflectedLight.directDiffuse, 1.0);`)),e.vertexShader=i,e.fragmentShader=a},r}var s8=2048;function c8(e,t,n=!1){let r=()=>n?2048:4096,i=()=>Math.floor(r()/9),a=r(),s=new hd(a,a,d);s.compareFunction=515,s.minFilter=s.magFilter=o;let c=new nn(a,a,{depthTexture:s,format:b,type:l}),u=new hf({side:2}),f=new ai;f.matrixAutoUpdate=!1;let p=[],m=new dh(90,1,.03,12),h=new Set;e.setRenderTarget(c),e.clear(),e.setRenderTarget(null);let g=new hd(s8,s8,d);g.compareFunction=515,g.minFilter=g.magFilter=o;let _=new nn(s8,s8,{depthTexture:g,format:b,type:l}),v=new gh,y=new ai;y.matrixAutoUpdate=!1;let x=[],S={uSolMapa:{value:g},uSolVeu:{value:_.texture},uSolMat:{value:new X},uSolDir:{value:new U(0,1,0)},uSolCor:{value:new U},uCeuE:{value:Array.from({length:6},()=>new U)}},C=!0;e.setRenderTarget(_),e.clear(),e.setRenderTarget(null);function w(){let t=new na;for(let[e,n]of[...p,...x])e.matrix.copy(n.matrixWorld),e.matrixWorld.copy(n.matrixWorld),e.visible=n.visible,t.expandByObject(n);let n=t.getCenter(new U),r=S.uSolDir.value;v.position.copy(n).addScaledVector(r,30),v.up.set(1,0,0),v.lookAt(n),v.updateMatrixWorld();let i=v.matrixWorld.clone().invert(),a=new na;for(let e=0;e<8;e++)a.expandByPoint(new U(e&1?t.max.x:t.min.x,e&2?t.max.y:t.min.y,e&4?t.max.z:t.min.z).applyMatrix4(i));Object.assign(v,{left:a.min.x,right:a.max.x,bottom:a.min.y,top:a.max.y,near:-a.max.z-.1,far:-a.min.z+.1}),v.updateProjectionMatrix(),S.uSolMat.value.set(.5,0,0,.5,0,.5,0,.5,0,0,.5,.5,0,0,0,1).multiply(v.projectionMatrix).multiply(i);let o=e.getRenderTarget(),s=e.autoClear,c=e.getClearColor(new Z),l=e.getClearAlpha();e.autoClear=!1,e.setRenderTarget(_),e.setClearColor(0xffffff,1),e.clear(),u.colorWrite=!1,e.render(f,v),u.colorWrite=!0,e.render(y,v),e.setClearColor(c,l),e.autoClear=s,e.setRenderTarget(o),C=!1}let T={value:[9,1/a,i()]};return{uniforms:{uAtlas:{value:s},uAtlasInfo:T,...S},get lado(){return r()},set leve(e){e!==n&&(n=e,c.setSize(r(),r()),T.value=[9,1/r(),i()],h.clear(),this.passo(99))},sol(e,t){S.uSolDir.value.set(...e).normalize(),S.uSolCor.value.set(...t),C=!0},ceu(e){e.forEach((e,t)=>S.uCeuE.value[t].set(...e))},juntarVeu(e,t){let n=new mc(e.geometry,new nc({color:new Z().setScalar(1-t),side:2,depthTest:!1,depthWrite:!1,blending:5,blendEquation:100,blendSrc:200,blendDst:202}));n.matrixAutoUpdate=!1,y.add(n),x.push([n,e])},juntar(e){let t=new mc(e.geometry,u);t.matrixAutoUpdate=!1,f.add(t),p.push([t,e])},sujar(e){if(C=!0,!e)return h.clear();for(let n of e)for(let e of t.zonas[n].indices)h.delete(e)},passo(n=4){C&&p.length&&w();let r=t.lamp.filter(e=>e.sombra&&t.acesa(e)&&!h.has(e.i)),a=r.slice(0,n);if(!a.length)return 0;for(let[e,t]of p)e.matrix.copy(t.matrixWorld),e.matrixWorld.copy(t.matrixWorld),e.visible=t.visible;let o=e.getRenderTarget(),s=i();for(let t of a){let n=t.quadro%9*s,r=Math.floor(t.quadro/9)*s;c.viewport.set(n,r,s,s),c.scissor.set(n,r,s,s),c.scissorTest=!0,m.fov=2*Math.atan(t.tanMeio)*180/Math.PI,m.updateProjectionMatrix(),m.position.set(...t.pos),m.up.copy(t.acima),m.lookAt(t.pos[0]+t.dir.x,t.pos[1]+t.dir.y,t.pos[2]+t.dir.z),e.setRenderTarget(c),e.render(f,m),h.add(t.i)}return e.setRenderTarget(o),r.length-a.length}}}export{nc as $,p as A,gm as At,du as B,ul as C,ai as Ct,lo as D,mo as Dt,pm as E,cl as Et,cs as F,rm as Ft,s as G,ad as H,ip as I,an as It,tg as J,N as K,T as L,nn as Lt,ml as M,H as Mt,iu as N,U as Nt,f as O,ph as Ot,as as P,tn as Pt,mc as Q,E as R,og as S,M as St,eg as T,pl as Tt,o as U,od as V,c as W,it as X,ms as Y,X as Z,oo as _,tm as _t,o8 as a,i as at,Z as b,b as bt,ub as c,gh as ct,g_ as d,tf as dt,mf as et,ob as f,hh as ft,ef as g,at as gt,na as h,gg as ht,_b as i,a as it,rg as j,cf as jt,hr as k,en as kt,lb as l,dh as lt,ll as m,sd as mt,e8 as n,n as nt,hb as o,_p as ot,im as p,fd as pt,um as q,gb as r,r as rt,pb as s,mr as st,c8 as t,pf as tt,s1 as u,fs as ut,is as v,_ as vt,no as w,df as wt,G as x,e as xt,t as y,e_ as yt,td as z};

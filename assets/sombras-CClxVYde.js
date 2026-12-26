@@ -4228,7 +4228,7 @@ void main() {
       vec3 s = clamp( ( log2( max( color * toneMappingExposure, 1e-10 ) ) - (${cb}.0) ) / 20.0, 0.0, 1.0 );
       vec3 v = texture( uLut, s * ${47/sb} + ${.5/sb} ).rgb;
       return mix( v / 12.92, pow( ( v + 0.055 ) / 1.055, vec3( 2.4 ) ), step( 0.04045, v ) );
-    }`),e.toneMapping=5}var db=.8,fb=.004;function pb(e){let t=e.lampadas.map((e,t)=>{let n=e.tipo===`POINT`?0:e.tipo===`SPOT`?1:e.comp>.3&&e.comp>4*e.larg?3:2,r=new U(...e.dir).normalize(),i=Math.abs(r.y)>.99?new U(1,0,0):new U(0,1,0),a=new U().crossVectors(r,i).normalize(),o=new U().crossVectors(a,r),s=n===1?Math.min(e.ang,160*Math.PI/180):150*Math.PI/180;return{...e,i:t,t:n,dir:r,direita:a,acima:o,tanMeio:Math.tan(s/2),sombra:n>0,atual:[0,0,0],de:[0,0,0],para:[0,0,0]}}),n=0;for(let e of t)e.quadro=e.sombra?n++:-1;if(n>81)throw Error(`atlas só tem 81 quadros, pediram ${n}`);let r=e.emissores.map(e=>({...e,atual:[0,0,0],de:[0,0,0],para:[0,0,0]})),i={};for(let t of e.zonas)i[t]={uL:{value:new Float32Array(768)},uN:{value:0},indices:e.porZona[t]};let a={value:new Float32Array(Math.max(1,r.length)*3)},o={props:{},janela:1,cortinas:0,t:1},s=e=>{for(let[t,n]of Object.entries(e))n!==null&&(t===`Janela`?o.janela=n:t===`Cortinas`?o.cortinas=n:o.props[t]=n)},c=[];function l(){for(let e of t){let[t,n,r,i]=e.estados[e.prop?o.props[e.prop]:0],a=t/(e.t<=1?4*Math.PI:Math.PI);e.de=e.atual.slice(),e.para=[n*a,r*a,i*a]}for(let e of r)e.de=e.atual.slice(),e.para=e.estados[e.prop?o.props[e.prop]:0]}function u(){for(let[e,n]of Object.entries(i)){let r=n.uL.value,i=0;for(let a of n.indices){let n=t[a],o=n.atual,s=Math.max(...o);if(s<=1e-4||!d.alcanca(n.zona,e))continue;let c=n.t===3?n.comp/2:0,l=Math.sqrt(s/fb)+c,u=n.t===1?Math.cos(n.ang/2):-2,f=n.t===1?[Math.max((1-u)*n.blend,1e-4),Math.max(n.raio**2,1e-4),0,0]:n.t===0?[1,Math.max(n.raio**2,1e-4),0,0]:[n.eixo[0]*c,n.eixo[1]*c,n.eixo[2]*c,n.area/Math.PI];r.set([...n.pos,n.t,n.dir.x,n.dir.y,n.dir.z,u,o[0],o[1],o[2],l*l,...f,n.direita.x,n.direita.y,n.direita.z,n.tanMeio,n.acima.x,n.acima.y,n.acima.z,n.quadro<0?-1:n.quadro+(n.nome.includes(`vitrine fita`)?100:0)],i*24),i++}n.uN.value=i}r.forEach((e,t)=>a.value.set(e.atual,t*3))}let d={lamp:t,emis:r,zonas:i,led:a,estado:o,aoMudar:c,alcanca:()=>!0,escrever:u,cenario(t,n,r=!1){s(e.casa.Dia),s(e.casa[t]),n!==void 0&&(o.janela=n),l(),o.t=0,r&&this.passo(db)},ajustar(e){s(e),l(),o.t=0},passo(e){if(o.t>=1)return!1;o.t=Math.min(1,o.t+e/db);let n=o.t;for(let e of[...t,...r])for(let t=0;t<3;t++)e.atual[t]=e.de[t]+(e.para[t]-e.de[t])*n;u();for(let e of c)e();return!0},acesa:e=>Math.max(...e.para,...e.atual)>1e-4};return d}var mb=`
+    }`),e.toneMapping=5}var db=.8,fb=.004;function pb(e){let t=e.lampadas.map((e,t)=>{let n=e.tipo===`POINT`?0:e.tipo===`SPOT`?1:e.comp>.3&&e.comp>4*e.larg?3:2,r=new U(...e.dir).normalize(),i=Math.abs(r.y)>.99?new U(1,0,0):new U(0,1,0),a=new U().crossVectors(r,i).normalize(),o=new U().crossVectors(a,r),s=n===1?Math.min(e.ang,160*Math.PI/180):150*Math.PI/180;return{...e,i:t,t:n,dir:r,direita:a,acima:o,tanMeio:Math.tan(s/2),sombra:n>0,atual:[0,0,0],de:[0,0,0],para:[0,0,0]}}),n=0;for(let e of t)e.quadro=e.sombra?n++:-1;if(n>81)throw Error(`atlas só tem 81 quadros, pediram ${n}`);let r=e.emissores.map(e=>({...e,atual:[0,0,0],de:[0,0,0],para:[0,0,0]})),i={};for(let t of e.zonas)i[t]={uL:{value:new ul(new Float32Array(768),6,32,_,f)},uN:{value:0},indices:e.porZona[t]};let a={value:new Float32Array(Math.max(1,r.length)*3)},o={props:{},janela:1,cortinas:0,t:1},s=e=>{for(let[t,n]of Object.entries(e))n!==null&&(t===`Janela`?o.janela=n:t===`Cortinas`?o.cortinas=n:o.props[t]=n)},c=[];function l(){for(let e of t){let[t,n,r,i]=e.estados[e.prop?o.props[e.prop]:0],a=t/(e.t<=1?4*Math.PI:Math.PI);e.de=e.atual.slice(),e.para=[n*a,r*a,i*a]}for(let e of r)e.de=e.atual.slice(),e.para=e.estados[e.prop?o.props[e.prop]:0]}function u(){for(let[e,n]of Object.entries(i)){let r=n.uL.value.image.data,i=0;for(let a of n.indices){let n=t[a],o=n.atual,s=Math.max(...o);if(s<=1e-4||!d.alcanca(n.zona,e))continue;let c=n.t===3?n.comp/2:0,l=Math.sqrt(s/fb)+c,u=n.t===1?Math.cos(n.ang/2):-2,f=n.t===1?[Math.max((1-u)*n.blend,1e-4),Math.max(n.raio**2,1e-4),0,0]:n.t===0?[1,Math.max(n.raio**2,1e-4),0,0]:[n.eixo[0]*c,n.eixo[1]*c,n.eixo[2]*c,n.area/Math.PI];r.set([...n.pos,n.t,n.dir.x,n.dir.y,n.dir.z,u,o[0],o[1],o[2],l*l,...f,n.direita.x,n.direita.y,n.direita.z,n.tanMeio,n.acima.x,n.acima.y,n.acima.z,n.quadro<0?-1:n.quadro+(n.nome.includes(`vitrine fita`)?100:0)],i*24),i++}n.uL.value.needsUpdate=!0,n.uN.value=i}r.forEach((e,t)=>a.value.set(e.atual,t*3))}let d={lamp:t,emis:r,zonas:i,led:a,estado:o,aoMudar:c,alcanca:()=>!0,escrever:u,cenario(t,n,r=!1){s(e.casa.Dia),s(e.casa[t]),n!==void 0&&(o.janela=n),l(),o.t=0,r&&this.passo(db)},ajustar(e){s(e),l(),o.t=0},passo(e){if(o.t>=1)return!1;o.t=Math.min(1,o.t+e/db);let n=o.t;for(let e of[...t,...r])for(let t=0;t<3;t++)e.atual[t]=e.de[t]+(e.para[t]-e.de[t])*n;u();for(let e of c)e();return!0},acesa:e=>Math.max(...e.para,...e.atual)>1e-4};return d}var mb=`
 #ifndef NICHO
 #define NICHO
 float nichoDe(vec3 P) {
@@ -4238,7 +4238,8 @@ float nichoDe(vec3 P) {
 }
 #endif
 `;function hb(e,t){for(let n of e)n.traverse(e=>{e.material?.defines?.LEVE&&(e.material.defines.LEVE=String(t),e.material.needsUpdate=!0)})}var gb=`${mb}#define ALCANCE 0.05
-uniform vec4 uL[192];
+uniform highp sampler2D uL; // textura, não uniforms: 32 lâmpadas somam 192 vetores e muito celular só aceita 224 por shader
+vec4 lampada(int i, int k) { return texelFetch(uL, ivec2(k, i), 0); }
 uniform int uN;
 uniform highp sampler2DShadow uAtlas;
 uniform vec3 uAtlasInfo; // quadros por linha, texel, resolução do quadro
@@ -4252,15 +4253,15 @@ float foraDe(vec3 w, vec3 h, bool nicho) {
 }
 
 float sombraMapa(int i, vec3 P, vec3 N) {
-  vec4 s0 = uL[i * 6 + 4], s1 = uL[i * 6 + 5];
+  vec4 s0 = lampada(i, 4), s1 = lampada(i, 5);
   if (s1.w < 0.0) return 1.0;
-  vec3 pos = uL[i * 6].xyz, dir = uL[i * 6 + 1].xyz;
+  vec3 pos = lampada(i, 0).xyz, dir = lampada(i, 1).xyz;
   float z0 = dot(P - pos, dir);
   float q = s1.w;
-  bool nicho = q >= 100.0, fita = uL[i * 6].w > 2.5;
+  bool nicho = q >= 100.0, fita = lampada(i, 0).w > 2.5;
   if (nicho) q -= 100.0;
-  vec3 h = fita ? uL[i * 6 + 3].xyz : vec3(0.0); // meia fita
-  float folga = uL[i * 6].w > 2.5 ? 0.015 : 0.003;
+  vec3 h = fita ? lampada(i, 3).xyz : vec3(0.0); // meia fita
+  float folga = lampada(i, 0).w > 2.5 ? 0.015 : 0.003;
   vec3 v = P + N * (max(z0, 0.0) * s0.w * 3.0 / uAtlasInfo.z + folga) - pos;
   float z = dot(v, dir);
   if (z < 0.04) return foraDe(P - pos, h, nicho);
@@ -4298,7 +4299,7 @@ float sombraDe(int i, vec3 P, vec3 N) { return sombraMapa(i, P, N) * (1.0 - 0.95
 // fita: irradiância exata de um segmento difuso (a mesma conta da tabela do Cycles), já com o cosseno da superfície.
 // M = direção média da luz que chega
 float fitaDe(int i, vec3 P, vec3 N, out vec3 M) {
-  vec4 a = uL[i * 6], b = uL[i * 6 + 1], d = uL[i * 6 + 3];
+  vec4 a = lampada(i, 0), b = lampada(i, 1), d = lampada(i, 3);
   float meio = length(d.xyz);
   vec3 u = d.xyz / meio, q = a.xyz - P;
   M = normalize(q);
@@ -4323,13 +4324,13 @@ float fitaDe(int i, vec3 P, vec3 N, out vec3 M) {
 
 // 1 perto da lâmpada, 0 no fim do alcance; no leve ela some a 22% dele (raiz de ALCANCE), sem degrau
 float alcanceDe(int i, vec3 ate) {
-  float k = dot(ate, ate) / uL[i * 6 + 2].w;
+  float k = dot(ate, ate) / lampada(i, 2).w;
   return LEVE ? 1.0 - smoothstep(ALCANCE * 0.5, ALCANCE, k) : step(k, 1.0);
 }
 
 // cor = irradiância de frente que chega de uma amostra da lâmpada i; L = direção até ela
 bool amostraDe(int i, vec3 alvo, vec3 P, out vec3 L, out vec3 cor) {
-  vec4 a = uL[i * 6], b = uL[i * 6 + 1], c = uL[i * 6 + 2], d = uL[i * 6 + 3];
+  vec4 a = lampada(i, 0), b = lampada(i, 1), c = lampada(i, 2), d = lampada(i, 3);
   vec3 v = alvo - P;
   float d2 = max(dot(v, v), 1e-6);
   L = v * inversesqrt(d2);
@@ -4422,7 +4423,7 @@ float oclusaoDe(vec3 n, vec3 r) {
   }
   for (int i = 0; i < 32; i++) {
     if (i >= uN) break;
-    vec4 a = uL[i * 6];
+    vec4 a = lampada(i, 0);
     vec3 ate = a.xyz - Pm;
     float perto = alcanceDe(i, ate);
     if (perto <= 0.0) continue;
@@ -4433,17 +4434,17 @@ float oclusaoDe(vec3 n, vec3 r) {
       #ifdef TECIDO
       vec3 M2;
       float Et = E > 0.0 ? 0.0 : fitaDe(i, Pm, -Nm, M2);
-      if (Et > 0.0) reflectedLight.directDiffuse += uTrans * Et * sombraDe(i, Pm, -Nm) * uL[i * 6 + 2].rgb * BRDF_Lambert(material.diffuseContribution);
+      if (Et > 0.0) reflectedLight.directDiffuse += uTrans * Et * sombraDe(i, Pm, -Nm) * lampada(i, 2).rgb * BRDF_Lambert(material.diffuseContribution);
       #endif
       if (E <= 0.0) continue;
       s = perto * sombraDe(i, Pm, Nm);
       if (s <= 0.0) continue;
-      reflectedLight.directDiffuse += E * s * uL[i * 6 + 2].rgb * BRDF_Lambert(material.diffuseContribution);
+      reflectedLight.directDiffuse += E * s * lampada(i, 2).rgb * BRDF_Lambert(material.diffuseContribution);
       if (LEVE) continue;
       // brilho: o ponto da fita mais próximo do raio refletido
       vec3 Vm = inverseTransformDirection(geometryViewDir, viewMatrix);
       vec3 R = reflect(-Vm, Nm);
-      vec3 meio = uL[i * 6 + 3].xyz, l0 = a.xyz - meio - Pm, ld = 2.0 * meio;
+      vec3 meio = lampada(i, 3).xyz, l0 = a.xyz - meio - Pm, ld = 2.0 * meio;
       float rl = dot(R, ld);
       float t = clamp((dot(R, l0) * rl - dot(l0, ld)) / max(dot(ld, ld) - rl * rl, 1e-5), 0.0, 1.0);
       vec3 L, cor;
